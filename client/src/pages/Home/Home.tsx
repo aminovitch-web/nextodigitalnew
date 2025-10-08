@@ -1,6 +1,5 @@
 import FadeIn from '@/components/effects/FadeIn'
 
-import Header from '@/layouts/Header/Header'
 import Hero from '@/components/sections/hero/Hero'
 import Services from '@/components/sections/services/Services'
 import Team from '@/components/sections/team/Team'

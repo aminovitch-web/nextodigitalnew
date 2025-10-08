@@ -58,7 +58,7 @@ export default function App() {
         <Footer />
       </FadeIn>
 
-      {/* ✅ Toaster global (affiche les messages de succès/erreur du contact) */}
+      
       <Toaster
         position="bottom-right"
         toastOptions={{
