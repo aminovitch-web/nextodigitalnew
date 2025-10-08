@@ -1,5 +1,5 @@
 import FadeIn from '@/components/effects/FadeIn'
-import { Toaster } from 'react-hot-toast' // 👈 ajoute ici
+import { Toaster } from 'react-hot-toast'
 
 import Header from '@/layouts/Header/Header'
 import Footer from '@/layouts/Footer/Footer'
@@ -14,9 +14,23 @@ import Contact from '@/components/sections/contact/Contact'
 import Process from '@/components/sections/process/Process'
 
 export default function App() {
+  const HEADER = 72
+
+  // ✅ Détecte la taille d’écran
+  const isMobile =
+    typeof window !== 'undefined' &&
+    window.matchMedia('(max-width: 960px)').matches
+
+  // ✅ Viewport responsive : déclenche plus tôt et compense le header sticky sur mobile
+  const viewportMobileFix = isMobile
+    ? { once: true, amount: 0.1, margin: `-${HEADER}px 0px -${HEADER}px 0px` }
+    : { once: true, amount: 0.25 }
+
   return (
     <div className="theme" id="top">
-      <a className="skip-link" href="#contenu">Aller au contenu</a>
+      <a className="skip-link" href="#contenu">
+        Aller au contenu
+      </a>
 
       <Header />
 
@@ -37,11 +51,27 @@ export default function App() {
           <Team />
         </FadeIn>
 
-        <FadeIn as="section" trigger="view" order={4} duration={1.5} distance={48}>
+        {/* ✅ Viewport spécial mobile ici */}
+        <FadeIn
+          as="section"
+          trigger="view"
+          order={4}
+          duration={1.5}
+          distance={48}
+          viewport={viewportMobileFix}
+        >
           <Works />
         </FadeIn>
 
-        <FadeIn as="section" trigger="view" order={5} duration={1.5} distance={48}>
+        {/* ✅ Et ici aussi */}
+        <FadeIn
+          as="section"
+          trigger="view"
+          order={5}
+          duration={1.5}
+          distance={48}
+          viewport={viewportMobileFix}
+        >
           <Testimonials />
         </FadeIn>
 
@@ -58,7 +88,6 @@ export default function App() {
         <Footer />
       </FadeIn>
 
-      
       <Toaster
         position="bottom-right"
         toastOptions={{
