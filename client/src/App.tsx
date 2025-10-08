@@ -16,12 +16,12 @@ import Process from '@/components/sections/process/Process'
 export default function App() {
   const HEADER = 72
 
-  // ✅ Détecte la taille d’écran
+  
   const isMobile =
     typeof window !== 'undefined' &&
     window.matchMedia('(max-width: 960px)').matches
 
-  // ✅ Viewport responsive : déclenche plus tôt et compense le header sticky sur mobile
+  
   const viewportMobileFix = isMobile
     ? { once: true, amount: 0.1, margin: `-${HEADER}px 0px -${HEADER}px 0px` }
     : { once: true, amount: 0.25 }
