@@ -398,15 +398,82 @@
     box-shadow: 0 12px 32px rgba(0,0,0,0.10);
   }
   
-  /* =========================
-     Testimonials
-     ========================= */
-  .testimonials__track{
-    display:grid; grid-template-columns: repeat(3, 1fr); gap:var(--space-6);
+/* =========================
+   Testimonials
+   ========================= */
+
+   figure {
+    margin: 0;
   }
-  .testimonial__quote{ font-size:18px; margin:0 0 14px; }
-  .testimonial__author{ display:flex; align-items:center; gap:12px; }
-  .testimonial__avatar{ width:48px;height:48px;border-radius:50%; object-fit:cover; }
+  
+  .testimonials__track {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+    align-items: stretch;
+    width: 100%;
+  }
+  
+  .testimonial {
+    margin: 0;
+    min-width: 0;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: var(--radius-l);
+    background: var(--white);
+    border: 1px solid rgba(93,70,54,0.12);
+    padding: var(--space-6);
+    box-shadow: 0 1px 0 rgba(93,70,54,0.06);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  
+  .testimonial:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-soft);
+    border-color: rgba(93,70,54,0.2);
+  }
+  
+  .testimonial__quote {
+    font-size: 18px;
+    margin: 0 0 14px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  
+  .testimonial__author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  
+  .testimonial__avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  
+  @media (max-width: 960px) {
+    .testimonials__track {
+      grid-template-columns: 1fr;
+    }
+    .testimonial {
+      padding: var(--space-4);
+    }
+    .testimonial__quote {
+      font-size: 16px;
+    }
+    .testimonial__author {
+      font-size: 14px;
+    }
+  }
+  
   
   /* =========================
      CTA

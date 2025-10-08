@@ -19,11 +19,11 @@ export default function Testimonials() {
               <blockquote className="testimonial__quote">“Temps de chargement divisés par 3, parcours clair.”</blockquote>
               <figcaption className="testimonial__author">
                 <img className="testimonial__avatar" src="https://picsum.photos/seed/avatar2/96/96" alt="" />
-                <div><strong>Karim L.</strong><br />CEO, SaaS C.</div>
+                <div><strong>Charles L.</strong><br />CEO, SaaS C.</div>
               </figcaption>
             </figure>
             <figure className="testimonial card">
-              <blockquote className="testimonial__quote">“Design précis, zéro dette technique.”</blockquote>
+              <blockquote className="testimonial__quote">“Design précis, aucune dette technique.”</blockquote>
               <figcaption className="testimonial__author">
                 <img className="testimonial__avatar" src="https://picsum.photos/seed/avatar3/96/96" alt="" />
                 <div><strong>Hélène M.</strong><br />Marketing, Cabinet A.</div>
