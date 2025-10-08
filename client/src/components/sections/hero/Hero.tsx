@@ -14,7 +14,7 @@ export default function Hero() {
             Design net. Code propre. <span className="hero__highlight">Impact business.</span>
           </h1>
           <p className="hero__subtitle">
-            Sites sur-mesure, rapides et accessibles — React + TypeScript, zéro bruit, 100% efficacité.
+          Sites sur-mesure, rapides et accessibles — React + TypeScript, clarté et performance.
           </p>
           <div className="hero__actions">
             <a href="#contact" className="btn btn--primary btn--lg">Parler de votre projet</a>
