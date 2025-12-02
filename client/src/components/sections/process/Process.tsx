@@ -15,60 +15,61 @@ import {
   }
   
   const steps: Step[] = [
-    {
-      id: 1,
-      title: 'Prise de contact',
-      text: 'On écoute vos objectifs, contraintes et délais. Réponse sous 24h.',
-      Icon: (props) => (
-        <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
-          <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M18 30c0 6 4 9 8 9s6-3 6-6c0-4-3-5-3-9 0-6-4-11-11-11S5 18 5 25" />
-            <path d="M33 10h10v8l-4-2-6 2z" />
-          </g>
-        </svg>
-      ),
-    },
-    {
-      id: 2,
-      title: 'Appel de cadrage',
-      text: 'Visio 30 min pour aligner périmètre, risques, KPIs.',
-      Icon: (props) => (
-        <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
-          <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-            <rect x="6" y="12" width="26" height="20" rx="6" />
-            <path d="M32 20l10-6v20l-10-6z" />
-          </g>
-        </svg>
-      ),
-    },
-    {
-      id: 3,
-      title: 'Validation du cahier des charges',
-      text: 'User stories, jalons, budget. OK → go sprint.',
-      Icon: (props) => (
-        <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
-          <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M10 8h18l8 8v20a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" />
-            <path d="M28 8v8h8M14 26l4 4 8-8M14 18h12" />
-          </g>
-        </svg>
-      ),
-    },
-    {
-      id: 4,
-      title: 'Déploiement & suivi',
-      text: 'Mise en prod, métriques, itérations rapides.',
-      Icon: (props) => (
-        <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
-          <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M18 30l-8 10 10-8M30 18l10-8-8 10" />
-            <path d="M18 30c6 2 14-6 12-12L28 16 16 28l2 2z" />
-            <path d="M6 38c6-2 10-2 14 2" />
-          </g>
-        </svg>
-      ),
-    },
-  ]
+  {
+    id: 1,
+    title: 'Prise de contact',
+    text: 'On échange sur votre projet, vos besoins et vos attentes. Réponse sous 24h.',
+    Icon: (props) => (
+      <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
+        <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M18 30c0 6 4 9 8 9s6-3 6-6c0-4-3-5-3-9 0-6-4-11-11-11S5 18 5 25" />
+          <path d="M33 10h10v8l-4-2-6 2z" />
+        </g>
+      </svg>
+    ),
+  },
+  {
+    id: 2,
+    title: 'Appel de présentation',
+    text: 'Un appel de 20–30 minutes pour comprendre votre activité et définir ce que vous souhaitez.',
+    Icon: (props) => (
+      <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
+        <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="6" y="12" width="26" height="20" rx="6" />
+          <path d="M32 20l10-6v20l-10-6z" />
+        </g>
+      </svg>
+    ),
+  },
+  {
+    id: 3,
+    title: 'Plan & validation',
+    text: 'Nous vous présentons un plan simple : pages, style, délais et tarif. Vous validez → on commence.',
+    Icon: (props) => (
+      <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
+        <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M10 8h18l8 8v20a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" />
+          <path d="M28 8v8h8M14 26l4 4 8-8M14 18h12" />
+        </g>
+      </svg>
+    ),
+  },
+  {
+    id: 4,
+    title: 'Mise en ligne & suivi',
+    text: 'Votre site est publié. Nous restons disponibles pour les ajustements et le suivi.',
+    Icon: (props) => (
+      <svg viewBox="0 0 48 48" aria-hidden="true" {...props}>
+        <g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M18 30l-8 10 10-8M30 18l10-8-8 10" />
+          <path d="M18 30c6 2 14-6 12-12L28 16 16 28l2 2z" />
+          <path d="M6 38c6-2 10-2 14 2" />
+        </g>
+      </svg>
+    ),
+  },
+]
+
   
   export default function Process() {
     const reduce = useReducedMotion()

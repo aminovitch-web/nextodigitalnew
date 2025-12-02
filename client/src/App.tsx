@@ -6,22 +6,21 @@ import Footer from '@/layouts/Footer/Footer'
 
 import Hero from '@/components/sections/hero/Hero'
 import Services from '@/components/sections/services/Services'
+import Process from '@/components/sections/process/Process'
+import Pricing from '@/components/sections/pricing/Pricing'
 import Team from '@/components/sections/team/Team'
 import Works from '@/components/sections/works/Works'
 import Testimonials from '@/components/sections/testimonials/Testimonials'
 import CTA from '@/components/sections/cta/CTA'
 import Contact from '@/components/sections/contact/Contact'
-import Process from '@/components/sections/process/Process'
 
 export default function App() {
   const HEADER = 72
 
-  
   const isMobile =
     typeof window !== 'undefined' &&
     window.matchMedia('(max-width: 960px)').matches
 
-  
   const viewportMobileFix = isMobile
     ? { once: true, amount: 0.1, margin: `-${HEADER}px 0px -${HEADER}px 0px` }
     : { once: true, amount: 0.25 }
@@ -47,23 +46,15 @@ export default function App() {
           <Process />
         </FadeIn>
 
+        {/* 🟨 NOUVELLE SECTION PRICING */}
         <FadeIn as="section" trigger="view" order={3} duration={1.5} distance={48}>
+          <Pricing />
+        </FadeIn>
+
+        <FadeIn as="section" trigger="view" order={4} duration={1.5} distance={48}>
           <Team />
         </FadeIn>
 
-        {/* ✅ Viewport spécial mobile ici */}
-        <FadeIn
-          as="section"
-          trigger="view"
-          order={4}
-          duration={1.5}
-          distance={48}
-          viewport={viewportMobileFix}
-        >
-          <Works />
-        </FadeIn>
-
-        {/* ✅ Et ici aussi */}
         <FadeIn
           as="section"
           trigger="view"
@@ -72,14 +63,25 @@ export default function App() {
           distance={48}
           viewport={viewportMobileFix}
         >
+          <Works />
+        </FadeIn>
+
+        <FadeIn
+          as="section"
+          trigger="view"
+          order={6}
+          duration={1.5}
+          distance={48}
+          viewport={viewportMobileFix}
+        >
           <Testimonials />
         </FadeIn>
 
-        <FadeIn as="section" trigger="view" order={6} duration={1.5} distance={48}>
+        <FadeIn as="section" trigger="view" order={7} duration={1.5} distance={48}>
           <CTA />
         </FadeIn>
 
-        <FadeIn as="section" trigger="view" order={7} duration={1.5} distance={48}>
+        <FadeIn as="section" trigger="view" order={8} duration={1.5} distance={48}>
           <Contact />
         </FadeIn>
       </main>
