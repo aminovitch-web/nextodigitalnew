@@ -10,16 +10,9 @@ type Status = "idle" | "loading";
 
 const FORBIDDEN_RE = /<|>|<\/?script\b|javascript:|data:text\/html/i;
 
-const MAX_LEN = {
-  name: 100,
-  email: 200,
-  phone: 40,
-  message: 4000,
-};
 
-/* -------------------------------------------------------
-   🎨 Couleurs Premium cohérentes avec Pricing
-------------------------------------------------------- */
+
+
 export const packStyles = {
   bronze: {
     color: "#B87333",
@@ -50,9 +43,7 @@ export const packStyles = {
   },
 } as const;
 
-/* -------------------------------------------------------
-   🔒 Type Guard pour corriger TS7053
-------------------------------------------------------- */
+
 function isPackId(x: any): x is keyof typeof packStyles {
   return x === "bronze" || x === "gold" || x === "diamond";
 }
