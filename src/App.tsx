@@ -10,7 +10,7 @@ import Process from '@/components/sections/process/Process'
 import Pricing from '@/components/sections/pricing/Pricing'
 import Team from '@/components/sections/team/Team'
 import Works from '@/components/sections/works/Works'
-import Testimonials from '@/components/sections/testimonials/Testimonials'
+// import Testimonials from '@/components/sections/testimonials/Testimonials'
 import CTA from '@/components/sections/cta/CTA'
 import Contact from '@/components/sections/contact/Contact'
 
@@ -46,7 +46,6 @@ export default function App() {
           <Process />
         </FadeIn>
 
-        {/* 🟨 NOUVELLE SECTION PRICING */}
         <FadeIn as="section" trigger="view" order={3} duration={1.5} distance={48}>
           <Pricing />
         </FadeIn>
@@ -66,22 +65,13 @@ export default function App() {
           <Works />
         </FadeIn>
 
-        <FadeIn
-          as="section"
-          trigger="view"
-          order={6}
-          duration={1.5}
-          distance={48}
-          viewport={viewportMobileFix}
-        >
-          <Testimonials />
-        </FadeIn>
+        {/* Testimonials section removed */}
 
-        <FadeIn as="section" trigger="view" order={7} duration={1.5} distance={48}>
+        <FadeIn as="section" trigger="view" order={6} duration={1.5} distance={48}>
           <CTA />
         </FadeIn>
 
-        <FadeIn as="section" trigger="view" order={8} duration={1.5} distance={48}>
+        <FadeIn as="section" trigger="view" order={7} duration={1.5} distance={48}>
           <Contact />
         </FadeIn>
       </main>
@@ -110,6 +100,10 @@ export default function App() {
           },
         }}
       />
+    </div>
+  )
+}
+
     </div>
   )
 }
