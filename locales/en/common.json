@@ -171,37 +171,37 @@
     "open_aria": "Open {{title}}",
     "items": {
       "picxara": {
-        "title": "Picxara — Remove Background",
+        "title": "Picxara: Remove Background",
         "text": "Free and ultra-fast tool to remove image backgrounds (transparent PNG, batch mode, sharp quality).",
         "alt": "Thumbnail of Picxara (remove background)",
         "tags": ["BG Removal", "Perf", "UX"]
       },
       "alaahza": {
-        "title": "Alaahza — Language learning",
+        "title": "Alaahza: Language learning",
         "text": "A multi-platform solution from Cameroon to learn languages: lessons, quizzes and progress tracking.",
         "alt": "Thumbnail of Alaahza (language learning)",
         "tags": ["EdTech", "Multi-platform", "A11y"]
       },
       "cayvay": {
-        "title": "Cay-Vay — Resume creation & optimization",
+        "title": "Cay-Vay: Resume creation & optimization",
         "text": "Resume creation and optimization: clean templates, quick export, readability/ATS guidance.",
         "alt": "Thumbnail of Cay-Vay (resume creation and optimization)",
         "tags": ["CV", "ATS", "UX"]
       },
       "azura": {
-        "title": "Azura Network — Gaming community",
+        "title": "Azura Network: Gaming community",
         "text": "Gaming community platform: news, discussions, tournaments and tools for passionate players.",
         "alt": "Thumbnail of Azura Network (gaming community platform)",
         "tags": ["Gaming", "Community", "WebApp"]
       },
       "tyrex": {
-        "title": "Tyrex Development — Digital agency",
+        "title": "Tyrex Development: Digital agency",
         "text": "Digital agency helping companies design, build and scale impactful digital projects.",
         "alt": "Thumbnail of Tyrex Development (digital agency)",
         "tags": ["Agency", "Design", "Strategy"]
       },
       "quable": {
-        "title": "Quable — PIM & DAM SaaS",
+        "title": "Quable: PIM & DAM SaaS",
         "text": "French PIM/DAM SaaS to centralize, enrich and distribute product data and media across channels.",
         "alt": "Thumbnail of Quable (PIM/DAM)",
         "tags": ["PIM", "DAM", "SaaS"]
@@ -218,6 +218,15 @@
   "contact": {
     "section_title": "Contact",
     "response_time": "Reply within 24 business hours",
+    "subtitle": "Tell us what you need and we will reply with a clear proposal.",
+    "trust_aria": "Trust highlights",
+    "trust_title": "Why work with us",
+    "trust_points": [
+      "Reply within 24 business hours",
+      "Free and fast quote",
+      "10+ projects delivered",
+      "Clients in France and across Europe"
+    ],
     "from_name": "{{brand}} – Form",
     "subject": "New contact request",
     "selected_pack_prefix": "Selected plan:",

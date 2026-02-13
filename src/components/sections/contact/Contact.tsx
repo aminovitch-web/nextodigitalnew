@@ -11,7 +11,7 @@ type Status = 'idle' | 'loading'
 
 const FORBIDDEN_RE = /<|>|<\/?script\b|javascript:|data:text\/html/i
 
-export const packStyles = {
+const packStyles = {
   bronze: {
     color: '#B87333',
     bg: '#F7E9DF',
@@ -152,6 +152,7 @@ export default function Contact() {
   )
 
   const serviceOptions = t('contact.service_options', { returnObjects: true }) as string[]
+  const trustPoints = t('contact.trust_points', { returnObjects: true }) as string[]
 
   return (
     <section id="contact" className="section contact">
@@ -194,10 +195,7 @@ export default function Contact() {
 
         <header className="section__head">
           <h2 className="section__title">{t('contact.section_title')}</h2>
-          <p className="section__subtitle contact__meta">
-            <span className="contact__badge" aria-hidden="true">📞</span>
-            {t('contact.response_time')}
-          </p>
+          <p className="section__subtitle">{t('contact.subtitle')}</p>
         </header>
 
         <form className="form card" onSubmit={onSubmit} noValidate>
@@ -246,11 +244,15 @@ export default function Contact() {
           </button>
         </form>
 
-        <aside className="contact__info">
-          <ul className="list">
-            <li><strong>{t('contact.info.email_label')}</strong> {t('contact.info.email_value')}</li>
-            <li><strong>{t('contact.info.hours_label')}</strong> {t('contact.info.hours_value')}</li>
-            <li><strong>{t('contact.info.based_label')}</strong> {t('contact.info.based_value')}</li>
+        <aside className="contact__trust card" aria-label={t('contact.trust_aria')}>
+          <h3 className="contact__trust-title">{t('contact.trust_title')}</h3>
+          <ul className="contact__trust-list">
+            {trustPoints.map((point) => (
+              <li className="contact__trust-item" key={point}>
+                <span className="contact__trust-check" aria-hidden="true">✓</span>
+                <span>{point}</span>
+              </li>
+            ))}
           </ul>
         </aside>
       </div>

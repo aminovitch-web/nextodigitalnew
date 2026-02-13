@@ -13,6 +13,7 @@ type ItemKey = 'picxara' | 'alaahza' | 'cayvay' | 'azura' | 'tyrex' | 'quable'
 type Item = {
   keyName: ItemKey
   url: string
+  fallback: string
 }
 
 const sshot = (u: string) =>
@@ -22,22 +23,54 @@ const thumio = (u: string) =>
 const microlink = (u: string) =>
   `https://api.microlink.io/?url=${encodeURIComponent(u)}&meta=false&screenshot=true&embed=screenshot.url`
 
-function useThumbChain(url: string) {
-  return useMemo(() => [sshot(url), thumio(url), microlink(url)], [url])
+const esc = (v: string) =>
+  v
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&apos;')
+
+const inlineFallback = (title: string) => {
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900'>
+  <defs>
+    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#f4f1ea'/>
+      <stop offset='100%' stop-color='#ede7da'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='900' fill='url(#g)'/>
+  <rect x='46' y='46' width='1108' height='808' rx='22' fill='none' stroke='#cdbf9d' stroke-width='4'/>
+  <text x='80' y='134' font-family='Inter, Arial, sans-serif' font-size='52' font-weight='700' fill='#5b4636'>${esc(title)}</text>
+  <text x='80' y='188' font-family='Inter, Arial, sans-serif' font-size='30' fill='#6b5a4d'>Miniature locale de secours</text>
+  </svg>`
+
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`
+}
+
+function useThumbChain(url: string, fallback: string, title: string) {
+  return useMemo(
+    () => [fallback, sshot(url), thumio(url), microlink(url), inlineFallback(title)],
+    [url, fallback, title],
+  )
 }
 
 function WorkCard({ item }: { item: Item }) {
   const { t } = useTranslation()
-  const chain = useThumbChain(item.url)
+  const baseKey = `worksSection.items.${item.keyName}`
+  const title = t(`${baseKey}.title`)
+  const chain = useThumbChain(item.url, item.fallback, title)
   const [idx, setIdx] = useState(0)
   const [loaded, setLoaded] = useState(false)
 
   const onError = () => setIdx((i) => (i < chain.length - 1 ? i + 1 : i))
   const onLoad = () => setLoaded(true)
 
-  const baseKey = `worksSection.items.${item.keyName}`
-  const title = t(`${baseKey}.title`)
   const tags = t(`${baseKey}.tags`, { returnObjects: true }) as string[]
+
+  useEffect(() => {
+    setLoaded(false)
+  }, [idx])
 
   return (
     <>
@@ -78,12 +111,12 @@ function WorkCard({ item }: { item: Item }) {
 }
 
 const items: Item[] = [
-  { keyName: 'picxara', url: 'https://picxara.com/' },
-  { keyName: 'alaahza', url: 'https://alaahza.com/' },
-  { keyName: 'cayvay', url: 'https://cay-vay.com/' },
-  { keyName: 'azura', url: 'https://azura.network/' },
-  { keyName: 'tyrex', url: 'https://tyrexdigital.com/' },
-  { keyName: 'quable', url: 'https://www.quable.com/' },
+  { keyName: 'picxara', url: 'https://picxara.com/', fallback: '/works/picxara.png' },
+  { keyName: 'alaahza', url: 'https://alaahza.com/', fallback: '/works/alaahza.png' },
+  { keyName: 'cayvay', url: 'https://cay-vay.com/', fallback: '/works/cayvay.png' },
+  { keyName: 'azura', url: 'https://azura.network/', fallback: '/works/azura.png' },
+  { keyName: 'tyrex', url: 'https://tyrexdigital.com/', fallback: '/works/tyrex.png' },
+  { keyName: 'quable', url: 'https://www.quable.com/', fallback: '/works/quable.png' },
 ]
 
 function wait(ms: number) {

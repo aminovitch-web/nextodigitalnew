@@ -171,37 +171,37 @@
     "open_aria": "Ouvrir {{title}}",
     "items": {
       "picxara": {
-        "title": "Picxara — Remove Background",
+        "title": "Picxara: Remove Background",
         "text": "Outil gratuit et ultra-rapide pour supprimer l’arrière-plan des images (PNG transparent, batch, qualité nette).",
         "alt": "Miniature de Picxara (remove background)",
         "tags": ["BG Removal", "Perf", "UX"]
       },
       "alaahza": {
-        "title": "Alaahza — Apprentissage des langues",
+        "title": "Alaahza: Apprentissage des langues",
         "text": "Solution camerounaise multi-plateforme pour apprendre les langues : leçons, quiz et suivi de progression.",
         "alt": "Miniature de Alaahza (apprentissage des langues)",
         "tags": ["EdTech", "Multi-plateforme", "A11y"]
       },
       "cayvay": {
-        "title": "Cay-Vay — CV & optimisation",
+        "title": "Cay-Vay: CV & optimisation",
         "text": "Création et optimisation de CV : modèles propres, export rapide, conseils lisibilité/ATS.",
         "alt": "Miniature de Cay-Vay (création et optimisation de CV)",
         "tags": ["CV", "ATS", "UX"]
       },
       "azura": {
-        "title": "Azura Network — Communauté gaming",
+        "title": "Azura Network: Communauté gaming",
         "text": "Plateforme de communauté gaming : actualités, discussions, tournois, et outils pour joueurs passionnés.",
         "alt": "Miniature de Azura Network (plateforme de communauté gaming)",
         "tags": ["Gaming", "Community", "WebApp"]
       },
       "tyrex": {
-        "title": "Tyrex Développement — Agence digitale",
+        "title": "Tyrex Développement: Agence digitale",
         "text": "Agence numérique aidant les entreprises à concevoir, développer et propulser leurs projets digitaux avec impact.",
         "alt": "Miniature de Tyrex Développement (agence digitale)",
         "tags": ["Agence", "Design", "Stratégie"]
       },
       "quable": {
-        "title": "Quable — PIM & DAM SaaS",
+        "title": "Quable: PIM & DAM SaaS",
         "text": "SaaS français de PIM/DAM pour centraliser, enrichir et diffuser données produits et médias sur tous les canaux.",
         "alt": "Miniature de Quable (PIM/DAM)",
         "tags": ["PIM", "DAM", "SaaS"]
@@ -218,6 +218,15 @@
   "contact": {
     "section_title": "Contact",
     "response_time": "Réponse sous 24h ouvrées",
+    "subtitle": "Décrivez votre besoin, on vous répond avec une proposition claire.",
+    "trust_aria": "Arguments de confiance",
+    "trust_title": "Pourquoi travailler avec nous",
+    "trust_points": [
+      "Réponse sous 24h ouvrées",
+      "Devis gratuit et rapide",
+      "+10 projets livrés",
+      "Clients en France et en Europe"
+    ],
     "from_name": "{{brand}} – Formulaire",
     "subject": "Nouvelle demande de contact",
     "selected_pack_prefix": "Pack choisi :",

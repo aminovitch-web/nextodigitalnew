@@ -1,5 +1,6 @@
 ﻿import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { I18N_KEYS } from '@/i18n'
 
 type LanguageSwitcherProps = {
   onSelect?: () => void
@@ -11,6 +12,10 @@ export function LanguageSwitcher({ onSelect }: LanguageSwitcherProps) {
 
   const switchLanguage = async (lng: 'fr' | 'en') => {
     if (activeLang === lng) return
+    if (typeof window !== 'undefined') {
+      window.localStorage.setItem(I18N_KEYS.MANUAL_STORAGE_KEY, '1')
+      window.localStorage.setItem(I18N_KEYS.LANGUAGE_STORAGE_KEY, lng)
+    }
     await i18n.changeLanguage(lng)
     onSelect?.()
   }

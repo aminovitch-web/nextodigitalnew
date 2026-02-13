@@ -29,7 +29,7 @@ export default function CTA() {
 
         <div className="cta__actions">
           <a
-            href="https://calendly.com/amineossif75017/30min"
+            href="https://calendly.com/calyptixdev/30min"
             className="btn btn--primary btn--lg"
             target="_blank"
             rel="noopener noreferrer"

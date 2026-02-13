@@ -791,20 +791,49 @@
   .form{
     grid-area:form;
   }
-  .contact__info{
+  .contact__trust{
     grid-area:info;
     min-width:0;
+    align-self:start;
+    padding:clamp(20px, 2.5vw, 28px);
+    border-radius:18px;
+    border:1px solid rgba(93,70,54,0.16);
+    background:
+      linear-gradient(180deg, rgba(195,176,145,0.12), rgba(255,255,255,0.88)) padding-box,
+      #fff border-box;
   }
-  .contact__info .list{
+  .contact__trust-title{
+    margin:0 0 10px;
+    font-size:clamp(20px, 2vw, 24px);
+  }
+  .contact__trust-list{
     list-style:none;
     padding:0;
     margin:0;
     display:grid;
-    gap:8px;
+    gap:2px;
   }
-  .contact__info .list li{
-    padding:9px 0;
+  .contact__trust-item{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    padding:12px 0;
     border-bottom:1px solid rgba(93,70,54,0.12);
+    color:#3d2f26f0;
+  }
+  .contact__trust-check{
+    display:grid;
+    place-items:center;
+    width:22px;
+    height:22px;
+    margin-top:1px;
+    flex:0 0 auto;
+    border-radius:999px;
+    background:rgba(189,183,107,0.22);
+    border:1px solid rgba(93,70,54,0.18);
+    color:#5B4636;
+    font-size:12px;
+    font-weight:700;
   }
   @media (max-width: 960px){
     .contact__grid{
@@ -857,24 +886,17 @@
   /* feedback Web3Forms */
   .form__status{ margin-top: 10px; min-height: 1.5em; }
   
-  /* badge “réponse sous 24h” */
-  .contact__meta{
-    display:inline-flex; align-items:center; gap:8px;
-    justify-content:center;
-    flex-wrap:wrap;
-  }
-  .contact__badge{
-    display:grid; place-items:center;
-    width:24px; height:24px; border-radius:8px;
-    background: rgba(189,183,107,0.18);
-    border:1px solid rgba(93,70,54,0.15);
-  }
+  /* Mobile contact adjustments */
   @media (max-width: 640px){
     .form__row{ gap:12px; }
     .form .btn{ width:100%; }
     .selected-pack{
       padding:12px 14px;
       border-radius:12px;
+    }
+    .contact__trust{
+      padding:18px;
+      border-radius:14px;
     }
   }
   
@@ -1275,3 +1297,4 @@ button.btn:disabled { opacity: .7; cursor: not-allowed; }
     padding: 5px 12px;
   }
 }
+
