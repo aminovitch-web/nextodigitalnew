@@ -1,5 +1,6 @@
 import FadeIn from '@/components/effects/FadeIn'
 import { Toaster } from 'react-hot-toast'
+import { useTranslation } from 'react-i18next'
 
 import Header from '@/layouts/Header/Header'
 import Footer from '@/layouts/Footer/Footer'
@@ -15,20 +16,22 @@ import CTA from '@/components/sections/cta/CTA'
 import Contact from '@/components/sections/contact/Contact'
 
 export default function App() {
-  const HEADER = 72
-
+  const { t } = useTranslation()
   const isMobile =
     typeof window !== 'undefined' &&
     window.matchMedia('(max-width: 960px)').matches
+  const HEADER = isMobile ? 68 : 72
 
   const viewportMobileFix = isMobile
     ? { once: true, amount: 0.1, margin: `-${HEADER}px 0px -${HEADER}px 0px` }
     : { once: true, amount: 0.25 }
 
+  const toastPosition = isMobile ? 'bottom-center' : 'bottom-right'
+
   return (
     <div className="theme" id="top">
       <a className="skip-link" href="#contenu">
-        Aller au contenu
+        {t('app.skip_to_content')}
       </a>
 
       <Header />
@@ -81,7 +84,7 @@ export default function App() {
       </FadeIn>
 
       <Toaster
-        position="bottom-right"
+        position={toastPosition}
         toastOptions={{
           duration: 3000,
           style: {

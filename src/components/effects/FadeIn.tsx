@@ -46,11 +46,21 @@ export default function FadeIn<T extends Tag = 'div'>({
   ...rest
 }: Props<T>) {
   const reduce = useReducedMotion()
-  const totalDelay = delay + order * orderStep
+  const isMobile =
+    typeof window !== 'undefined' &&
+    window.matchMedia('(max-width: 960px)').matches
+  const skipInitialHiddenState = reduce || isMobile
+  const totalDelay = trigger === 'mount' ? delay + order * orderStep : delay
+  const mobileViewAmount = 0.12
+  const finalAmount = trigger === 'view' && isMobile ? Math.min(amount, mobileViewAmount) : amount
+  const finalMargin =
+    trigger === 'view' && isMobile && margin === '0px 0px -10% 0px'
+      ? '0px 0px -4% 0px'
+      : margin
 
   // --- MODE HEADER : opacity-only (pas de transform/blur) ---
   const isHeader = as === 'header'
-  const _distance = (reduce || isHeader) ? 0 : distance
+  const _distance = (reduce || isHeader) ? 0 : (trigger === 'view' && isMobile ? Math.min(distance, 24) : distance)
   const _scaleFrom = (reduce || isHeader) ? 1 : scaleFrom
   const _filterHidden = (reduce || isHeader) ? 'none' : `blur(${blur}px)`
 
@@ -62,7 +72,7 @@ export default function FadeIn<T extends Tag = 'div'>({
       scale: 1,
       filter: 'blur(0px)',
       transition: {
-        duration: reduce ? 0 : duration,
+        duration: reduce ? 0 : (trigger === 'view' && isMobile ? Math.min(duration, 0.9) : duration),
         ease,
         delay: totalDelay,
         ...(staggerChildren || delayChildren
@@ -82,8 +92,15 @@ export default function FadeIn<T extends Tag = 'div'>({
 
   const baseProps =
     trigger === 'view'
-      ? { initial: 'hidden', whileInView: 'show', viewport: { once: true, amount, margin } }
-      : { initial: 'hidden', animate: 'show' }
+      ? {
+          initial: skipInitialHiddenState ? false : 'hidden',
+          whileInView: 'show',
+          viewport: { once: true, amount: finalAmount, margin: finalMargin },
+        }
+      : {
+          initial: skipInitialHiddenState ? false : 'hidden',
+          animate: 'show',
+        }
 
   // Important : ne pas annoncer `will-change: transform` pour le header
   const willChange = isHeader ? 'opacity' : 'transform, opacity'

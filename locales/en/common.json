@@ -1,0 +1,279 @@
+﻿{
+  "brand": {
+    "name": "Calyptix Development"
+  },
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "team": "Team",
+    "works": "Work",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "cta_quote": "Request a quote"
+  },
+  "app": {
+    "skip_to_content": "Skip to content"
+  },
+  "header": {
+    "banner_aria": "Site header",
+    "home_aria": "Home {{brand}}",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "menu_sr": "Open menu",
+    "nav_aria": "Main navigation",
+    "language_selector": "Choose language",
+    "lang_fr": "French",
+    "lang_en": "English"
+  },
+  "footer": {
+    "aria": "Footer",
+    "back_to_top": "Back to top",
+    "text": "Elegant, accessible and fast websites.",
+    "nav_aria": "Secondary navigation",
+    "copyright": "© {{year}} {{brand}}. All rights reserved."
+  },
+  "hero": {
+    "section_aria": "Presentation section",
+    "title_before": "A modern showcase. A professional result.",
+    "title_highlight": "For your business.",
+    "subtitle": "A custom website that is fast and accessible, designed to highlight your business.",
+    "cta_project": "Talk about your project",
+    "cta_works": "View our work",
+    "next_section_aria": "Go to next section"
+  },
+  "servicesSection": {
+    "section_aria": "Services and outcomes",
+    "title": "Concrete results",
+    "subtitle": "Clear, fast and reliable websites built with modern and stable technologies.",
+    "cards": {
+      "design": {
+        "title": "Design & UX",
+        "text": "Clean, modern design to present your business clearly and professionally."
+      },
+      "dev": {
+        "title": "Web Development",
+        "text": "Fast, stable and pleasant websites built with modern technologies."
+      },
+      "seo": {
+        "title": "Google Visibility",
+        "text": "Clean structure and SEO best practices to improve your presence on Google."
+      }
+    }
+  },
+  "process": {
+    "section_aria": "Our process",
+    "title": "Process",
+    "subtitle": "A clear workflow in 4 steps.",
+    "steps": {
+      "step1": {
+        "title": "Initial contact",
+        "text": "We discuss your project, your needs and your expectations. Response within 24h."
+      },
+      "step2": {
+        "title": "Discovery call",
+        "text": "A 20–30 minute call to understand your business and define what you need."
+      },
+      "step3": {
+        "title": "Plan & validation",
+        "text": "We present a simple plan: pages, style, timeline and price. You approve → we start."
+      },
+      "step4": {
+        "title": "Launch & follow-up",
+        "text": "Your website goes live. We remain available for adjustments and follow-up."
+      }
+    },
+    "cta": "Start the project"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Clear offers designed for every need.",
+    "selected_toast": "{{title}} plan selected",
+    "packs": {
+      "bronze": {
+        "title": "Essential",
+        "price": "€490",
+        "badge": "",
+        "description": "A simple and fast showcase website, ideal to get started.",
+        "features": [
+          "1 to 3 pages",
+          "Modern UI, optimized for mobile & desktop",
+          "Basic SEO",
+          "Contact form",
+          "Deployment included"
+        ],
+        "cta": "Order"
+      },
+      "gold": {
+        "title": "Professional",
+        "price": "€990",
+        "badge": "Best choice",
+        "description": "Our most balanced offer: custom design, clean SEO and lightweight animations.",
+        "features": [
+          "4 to 6 pages",
+          "Custom design",
+          "Animations & micro-interactions",
+          "Structural SEO",
+          "Google Analytics",
+          "30 days of support"
+        ],
+        "cta": "Order"
+      },
+      "diamond": {
+        "title": "Premium",
+        "price": "Custom quote",
+        "badge": "",
+        "description": "For complex projects: platform, e-commerce, portal, app.",
+        "features": [
+          "Unlimited pages",
+          "Advanced features",
+          "Custom architecture",
+          "Advanced animations",
+          "Dedicated support"
+        ],
+        "cta": "Contact"
+      }
+    }
+  },
+  "teamSection": {
+    "section_aria": "Our team",
+    "title": "Team",
+    "subtitle": "Two profiles, one standard: quality.",
+    "toggle_aria": "Skills display mode",
+    "toggle_badges": "Badges",
+    "toggle_logos": "Logos",
+    "skills_logos_aria": "Skills (logos)",
+    "skills_badges_aria": "Skills (badges)",
+    "linkedin_title": "LinkedIn",
+    "members": {
+      "amine": {
+        "alt": "Portrait of Amine",
+        "name": "Amine",
+        "role": "Full-Stack Developer",
+        "bio": "Robust architecture, clean interfaces, performance and accessibility. Clear docs, precise delivery.",
+        "linkedin_aria": "Amine's LinkedIn",
+        "tags": ["React", "TypeScript", "NestJS", "PostgreSQL"]
+      },
+      "alban": {
+        "alt": "Portrait of Alban",
+        "name": "Alban",
+        "role": "Lead Developer — React Expert",
+        "bio": "Reusable design systems, CI/CD pipelines, front-end optimization, quality and strict typing.",
+        "linkedin_aria": "Alban's LinkedIn",
+        "tags": ["React", "Framer Motion", "DX", "QA"]
+      }
+    }
+  },
+  "worksSection": {
+    "section_aria": "Work",
+    "title": "Work",
+    "subtitle": "Selection of representative projects (dynamic thumbnails).",
+    "open_aria": "Open {{title}}",
+    "items": {
+      "picxara": {
+        "title": "Picxara — Remove Background",
+        "text": "Free and ultra-fast tool to remove image backgrounds (transparent PNG, batch mode, sharp quality).",
+        "alt": "Thumbnail of Picxara (remove background)",
+        "tags": ["BG Removal", "Perf", "UX"]
+      },
+      "alaahza": {
+        "title": "Alaahza — Language learning",
+        "text": "A multi-platform solution from Cameroon to learn languages: lessons, quizzes and progress tracking.",
+        "alt": "Thumbnail of Alaahza (language learning)",
+        "tags": ["EdTech", "Multi-platform", "A11y"]
+      },
+      "cayvay": {
+        "title": "Cay-Vay — Resume creation & optimization",
+        "text": "Resume creation and optimization: clean templates, quick export, readability/ATS guidance.",
+        "alt": "Thumbnail of Cay-Vay (resume creation and optimization)",
+        "tags": ["CV", "ATS", "UX"]
+      },
+      "azura": {
+        "title": "Azura Network — Gaming community",
+        "text": "Gaming community platform: news, discussions, tournaments and tools for passionate players.",
+        "alt": "Thumbnail of Azura Network (gaming community platform)",
+        "tags": ["Gaming", "Community", "WebApp"]
+      },
+      "tyrex": {
+        "title": "Tyrex Development — Digital agency",
+        "text": "Digital agency helping companies design, build and scale impactful digital projects.",
+        "alt": "Thumbnail of Tyrex Development (digital agency)",
+        "tags": ["Agency", "Design", "Strategy"]
+      },
+      "quable": {
+        "title": "Quable — PIM & DAM SaaS",
+        "text": "French PIM/DAM SaaS to centralize, enrich and distribute product data and media across channels.",
+        "alt": "Thumbnail of Quable (PIM/DAM)",
+        "tags": ["PIM", "DAM", "SaaS"]
+      }
+    }
+  },
+  "cta": {
+    "section_aria": "Final call to action",
+    "title": "Let's talk about your project.",
+    "text": "A 30-minute call to understand your needs and lay the foundations of the ideal website.",
+    "call_30": "Book a 30-min call",
+    "quote": "Request a quote"
+  },
+  "contact": {
+    "section_title": "Contact",
+    "response_time": "Reply within 24 business hours",
+    "from_name": "{{brand}} – Form",
+    "subject": "New contact request",
+    "selected_pack_prefix": "Selected plan:",
+    "remove_selected_aria": "Remove selected plan",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "service": "Service",
+      "message": "Message"
+    },
+    "service_options": ["Showcase website", "React app", "Design system", "Technical SEO"],
+    "submit": "Send",
+    "submitting": "Sending...",
+    "info": {
+      "email_label": "Email:",
+      "email_value": "Calyptix Development",
+      "hours_label": "Hours:",
+      "hours_value": "Mon–Fri, 9am–6pm",
+      "based_label": "Based in:",
+      "based_value": "Remote (FR/ES)"
+    },
+    "toasts": {
+      "anti_bot": "Anti-bot verification.",
+      "too_fast": "Submission too fast.",
+      "forbidden": "Forbidden characters.",
+      "invalid_email": "Invalid email.",
+      "invalid_phone": "Invalid phone number.",
+      "required_missing": "Required fields are missing.",
+      "loading": "Sending...",
+      "sent": "Message sent!",
+      "error": "Error.",
+      "network_error": "Connection failed.",
+      "pack_removed": "Plan removed"
+    }
+  },
+  "testimonials": {
+    "section_aria": "Client testimonials",
+    "title": "They recommend us",
+    "subtitle": "Smooth collaboration, clean deliverables.",
+    "items": [
+      {
+        "quote": "“Solid front-end architecture and measurable outcomes.”",
+        "name": "Julie M.",
+        "role": "Co-founder, Studio B."
+      },
+      {
+        "quote": "“Load times cut by 3, with a clear user journey.”",
+        "name": "Charles L.",
+        "role": "CEO, SaaS C."
+      },
+      {
+        "quote": "“Precise design, zero technical debt.”",
+        "name": "Hélène M.",
+        "role": "Marketing, Firm A."
+      }
+    ]
+  }
+}

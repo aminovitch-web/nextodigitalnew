@@ -1,7 +1,9 @@
-import { useEffect } from 'react'
+﻿import { useEffect } from 'react'
+import { useTranslation } from 'react-i18next'
 
 export default function CTA() {
-  // On charge le script Calendly une seule fois, sans créer de badge
+  const { t } = useTranslation()
+
   useEffect(() => {
     const link = document.createElement('link')
     link.href = 'https://assets.calendly.com/assets/external/widget.css'
@@ -20,26 +22,23 @@ export default function CTA() {
   }, [])
 
   return (
-    <section className="section cta" aria-label="Appel à l'action final">
+    <section className="section cta" aria-label={t('cta.section_aria')}>
       <div className="container cta__inner">
-        <h2 className="cta__title">Discutons de votre projet.</h2>
-        <p className="cta__text">
-          Un échange de 30&nbsp;minutes pour comprendre vos besoins et poser les bases du site idéal.
-        </p>
+        <h2 className="cta__title">{t('cta.title')}</h2>
+        <p className="cta__text">{t('cta.text')}</p>
 
-        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-          {/* Ouvre Calendly dans un nouvel onglet (aucun badge ni branding) */}
+        <div className="cta__actions">
           <a
             href="https://calendly.com/amineossif75017/30min"
             className="btn btn--primary btn--lg"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Prendre un appel 30&nbsp;min
+            {t('cta.call_30')}
           </a>
 
           <a className="btn btn--ghost btn--lg" href="#contact">
-            Obtenir un devis
+            {t('cta.quote')}
           </a>
         </div>
       </div>

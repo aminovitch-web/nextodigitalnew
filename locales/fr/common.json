@@ -1,0 +1,279 @@
+﻿{
+  "brand": {
+    "name": "Calyptix Développement"
+  },
+  "common": {
+    "home": "Accueil",
+    "services": "Services",
+    "pricing": "Tarifs",
+    "team": "Équipe",
+    "works": "Réalisations",
+    "testimonials": "Témoignages",
+    "contact": "Contact",
+    "cta_quote": "Demander un devis"
+  },
+  "app": {
+    "skip_to_content": "Aller au contenu"
+  },
+  "header": {
+    "banner_aria": "En-tête du site",
+    "home_aria": "Accueil {{brand}}",
+    "menu_open": "Ouvrir le menu",
+    "menu_close": "Fermer le menu",
+    "menu_sr": "Ouvrir le menu",
+    "nav_aria": "Navigation principale",
+    "language_selector": "Choisir la langue",
+    "lang_fr": "Français",
+    "lang_en": "English"
+  },
+  "footer": {
+    "aria": "Pied de page",
+    "back_to_top": "Retour en haut",
+    "text": "Sites web élégants, accessibles et rapides.",
+    "nav_aria": "Navigation secondaire",
+    "copyright": "© {{year}} {{brand}}. Tous droits réservés."
+  },
+  "hero": {
+    "section_aria": "Section de présentation",
+    "title_before": "Une vitrine moderne. Un résultat professionnel.",
+    "title_highlight": "Pour votre activité.",
+    "subtitle": "Votre site sur-mesure, rapide et accessible, pensé pour mettre votre activité en valeur.",
+    "cta_project": "Parler de votre projet",
+    "cta_works": "Voir nos réalisations",
+    "next_section_aria": "Aller à la section suivante"
+  },
+  "servicesSection": {
+    "section_aria": "Services et résultats",
+    "title": "Résultats concrets",
+    "subtitle": "Des sites clairs, rapides et fiables, construits avec des technologies modernes et stables.",
+    "cards": {
+      "design": {
+        "title": "Design & UX",
+        "text": "Un design propre et moderne pour présenter votre activité de manière claire et professionnelle."
+      },
+      "dev": {
+        "title": "Développement Web",
+        "text": "Sites rapides, stables et agréables à utiliser, développés avec des technologies modernes."
+      },
+      "seo": {
+        "title": "Visibilité Google",
+        "text": "Structure propre et bonnes pratiques SEO pour améliorer votre présence sur Google."
+      }
+    }
+  },
+  "process": {
+    "section_aria": "Notre process",
+    "title": "Process",
+    "subtitle": "Un déroulé clair, en 4 étapes.",
+    "steps": {
+      "step1": {
+        "title": "Prise de contact",
+        "text": "On échange sur votre projet, vos besoins et vos attentes. Réponse sous 24h."
+      },
+      "step2": {
+        "title": "Appel de présentation",
+        "text": "Un appel de 20–30 minutes pour comprendre votre activité et définir ce que vous souhaitez."
+      },
+      "step3": {
+        "title": "Plan & validation",
+        "text": "Nous vous présentons un plan simple : pages, style, délais et tarif. Vous validez → on commence."
+      },
+      "step4": {
+        "title": "Mise en ligne & suivi",
+        "text": "Votre site est publié. Nous restons disponibles pour les ajustements et le suivi."
+      }
+    },
+    "cta": "Démarrer le projet"
+  },
+  "pricing": {
+    "title": "Tarifs",
+    "subtitle": "Des offres claires, pensées pour tous les besoins.",
+    "selected_toast": "Pack {{title}} sélectionné",
+    "packs": {
+      "bronze": {
+        "title": "Essential",
+        "price": "490€",
+        "badge": "",
+        "description": "Un site vitrine simple, rapide, idéal pour démarrer.",
+        "features": [
+          "1 à 3 pages",
+          "Interface moderne, optimisée mobile & desktop",
+          "SEO de base",
+          "Formulaire de contact",
+          "Mise en ligne comprise"
+        ],
+        "cta": "Commander"
+      },
+      "gold": {
+        "title": "Professionnel",
+        "price": "990€",
+        "badge": "Meilleur choix",
+        "description": "Notre offre la plus équilibrée : design sur-mesure, SEO propre, animations légères.",
+        "features": [
+          "4 à 6 pages",
+          "Design personnalisé",
+          "Animations & micro-interactions",
+          "SEO structurel",
+          "Google Analytics",
+          "30 jours de support"
+        ],
+        "cta": "Commander"
+      },
+      "diamond": {
+        "title": "Premium",
+        "price": "Sur devis",
+        "badge": "",
+        "description": "Pour les projets complexes : plateforme, e-commerce, portail, app.",
+        "features": [
+          "Nombre de pages illimité",
+          "Fonctionnalités avancées",
+          "Architecture sur mesure",
+          "Animations complexes",
+          "Accompagnement dédié"
+        ],
+        "cta": "Contacter"
+      }
+    }
+  },
+  "teamSection": {
+    "section_aria": "Notre équipe",
+    "title": "Équipe",
+    "subtitle": "Deux profils, une exigence : la qualité.",
+    "toggle_aria": "Affichage des compétences",
+    "toggle_badges": "Badges",
+    "toggle_logos": "Logos",
+    "skills_logos_aria": "Compétences (logos)",
+    "skills_badges_aria": "Compétences (badges)",
+    "linkedin_title": "LinkedIn",
+    "members": {
+      "amine": {
+        "alt": "Portrait d’Amine",
+        "name": "Amine",
+        "role": "Développeur Full-Stack",
+        "bio": "Architecture robuste, interfaces nettes, performance & accessibilité. Documentation claire, livraison précise.",
+        "linkedin_aria": "LinkedIn de Amine",
+        "tags": ["React", "TypeScript", "NestJS", "PostgreSQL"]
+      },
+      "alban": {
+        "alt": "Portrait d’Alban",
+        "name": "Alban",
+        "role": "Lead Developer — Expert React",
+        "bio": "Design systems réutilisables, pipelines CI/CD, optimisation front, qualité et typage strict.",
+        "linkedin_aria": "LinkedIn de Alban",
+        "tags": ["React", "Framer Motion", "DX", "QA"]
+      }
+    }
+  },
+  "worksSection": {
+    "section_aria": "Réalisations",
+    "title": "Réalisations",
+    "subtitle": "Sélection de projets représentatifs (miniatures dynamiques).",
+    "open_aria": "Ouvrir {{title}}",
+    "items": {
+      "picxara": {
+        "title": "Picxara — Remove Background",
+        "text": "Outil gratuit et ultra-rapide pour supprimer l’arrière-plan des images (PNG transparent, batch, qualité nette).",
+        "alt": "Miniature de Picxara (remove background)",
+        "tags": ["BG Removal", "Perf", "UX"]
+      },
+      "alaahza": {
+        "title": "Alaahza — Apprentissage des langues",
+        "text": "Solution camerounaise multi-plateforme pour apprendre les langues : leçons, quiz et suivi de progression.",
+        "alt": "Miniature de Alaahza (apprentissage des langues)",
+        "tags": ["EdTech", "Multi-plateforme", "A11y"]
+      },
+      "cayvay": {
+        "title": "Cay-Vay — CV & optimisation",
+        "text": "Création et optimisation de CV : modèles propres, export rapide, conseils lisibilité/ATS.",
+        "alt": "Miniature de Cay-Vay (création et optimisation de CV)",
+        "tags": ["CV", "ATS", "UX"]
+      },
+      "azura": {
+        "title": "Azura Network — Communauté gaming",
+        "text": "Plateforme de communauté gaming : actualités, discussions, tournois, et outils pour joueurs passionnés.",
+        "alt": "Miniature de Azura Network (plateforme de communauté gaming)",
+        "tags": ["Gaming", "Community", "WebApp"]
+      },
+      "tyrex": {
+        "title": "Tyrex Développement — Agence digitale",
+        "text": "Agence numérique aidant les entreprises à concevoir, développer et propulser leurs projets digitaux avec impact.",
+        "alt": "Miniature de Tyrex Développement (agence digitale)",
+        "tags": ["Agence", "Design", "Stratégie"]
+      },
+      "quable": {
+        "title": "Quable — PIM & DAM SaaS",
+        "text": "SaaS français de PIM/DAM pour centraliser, enrichir et diffuser données produits et médias sur tous les canaux.",
+        "alt": "Miniature de Quable (PIM/DAM)",
+        "tags": ["PIM", "DAM", "SaaS"]
+      }
+    }
+  },
+  "cta": {
+    "section_aria": "Appel à l'action final",
+    "title": "Discutons de votre projet.",
+    "text": "Un échange de 30 minutes pour comprendre vos besoins et poser les bases du site idéal.",
+    "call_30": "Prendre un appel 30 min",
+    "quote": "Obtenir un devis"
+  },
+  "contact": {
+    "section_title": "Contact",
+    "response_time": "Réponse sous 24h ouvrées",
+    "from_name": "{{brand}} – Formulaire",
+    "subject": "Nouvelle demande de contact",
+    "selected_pack_prefix": "Pack choisi :",
+    "remove_selected_aria": "Retirer le pack sélectionné",
+    "fields": {
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "service": "Service",
+      "message": "Message"
+    },
+    "service_options": ["Site vitrine", "App React", "Design system", "SEO technique"],
+    "submit": "Envoyer",
+    "submitting": "Envoi...",
+    "info": {
+      "email_label": "Email :",
+      "email_value": "Calyptix Développement",
+      "hours_label": "Horaires :",
+      "hours_value": "Lun–Ven, 9h–18h",
+      "based_label": "Basés à :",
+      "based_value": "Remote (FR/ES)"
+    },
+    "toasts": {
+      "anti_bot": "Vérification anti-bot.",
+      "too_fast": "Soumission trop rapide.",
+      "forbidden": "Caractères interdits.",
+      "invalid_email": "Email invalide.",
+      "invalid_phone": "Téléphone invalide.",
+      "required_missing": "Champs obligatoires manquants.",
+      "loading": "Envoi...",
+      "sent": "Message envoyé !",
+      "error": "Erreur.",
+      "network_error": "Connexion impossible.",
+      "pack_removed": "Pack supprimé"
+    }
+  },
+  "testimonials": {
+    "section_aria": "Témoignages clients",
+    "title": "Ils recommandent",
+    "subtitle": "Des collaborations simples, des livrables propres.",
+    "items": [
+      {
+        "quote": "“Architecture front solide et résultats mesurables.”",
+        "name": "Julie M.",
+        "role": "Co-fondatrice, Studio B."
+      },
+      {
+        "quote": "“Temps de chargement divisés par 3, parcours clair.”",
+        "name": "Charles L.",
+        "role": "CEO, SaaS C."
+      },
+      {
+        "quote": "“Design précis, aucune dette technique.”",
+        "name": "Hélène M.",
+        "role": "Marketing, Cabinet A."
+      }
+    ]
+  }
+}

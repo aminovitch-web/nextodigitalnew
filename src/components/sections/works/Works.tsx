@@ -1,4 +1,4 @@
-import {
+﻿import {
   motion,
   useReducedMotion,
   cubicBezier,
@@ -6,16 +6,15 @@ import {
   useInView,
 } from 'framer-motion'
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+
+type ItemKey = 'picxara' | 'alaahza' | 'cayvay' | 'azura' | 'tyrex' | 'quable'
 
 type Item = {
+  keyName: ItemKey
   url: string
-  title: string
-  text: string
-  alt: string
-  tags: string[]
 }
 
-/* ---- Providers SANS clé API ---- */
 const sshot = (u: string) =>
   `https://mini.s-shot.ru/1200x900/1200/png/?${encodeURI(u)}`
 const thumio = (u: string) =>
@@ -28,12 +27,17 @@ function useThumbChain(url: string) {
 }
 
 function WorkCard({ item }: { item: Item }) {
+  const { t } = useTranslation()
   const chain = useThumbChain(item.url)
   const [idx, setIdx] = useState(0)
   const [loaded, setLoaded] = useState(false)
 
-  const onError = () => setIdx(i => (i < chain.length - 1 ? i + 1 : i))
-  const onLoad  = () => setLoaded(true)
+  const onError = () => setIdx((i) => (i < chain.length - 1 ? i + 1 : i))
+  const onLoad = () => setLoaded(true)
+
+  const baseKey = `worksSection.items.${item.keyName}`
+  const title = t(`${baseKey}.title`)
+  const tags = t(`${baseKey}.tags`, { returnObjects: true }) as string[]
 
   return (
     <>
@@ -42,12 +46,12 @@ function WorkCard({ item }: { item: Item }) {
         href={item.url}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Ouvrir ${item.title}`}
+        aria-label={t('worksSection.open_aria', { title })}
       >
         <figure className={`work__figure ${loaded ? 'is-loaded' : ''}`}>
           <img
             src={chain[idx]}
-            alt={item.alt}
+            alt={t(`${baseKey}.alt`)}
             loading="lazy"
             decoding="async"
             onError={onError}
@@ -59,13 +63,13 @@ function WorkCard({ item }: { item: Item }) {
       <div className="work__body">
         <h3 className="work__title">
           <a href={item.url} target="_blank" rel="noopener noreferrer">
-            {item.title}
+            {title}
           </a>
         </h3>
-        <p className="work__text">{item.text}</p>
+        <p className="work__text">{t(`${baseKey}.text`)}</p>
         <ul className="tags">
-          {item.tags.map(t => (
-            <li className="tag" key={t}>{t}</li>
+          {tags.map((tag) => (
+            <li className="tag" key={tag}>{tag}</li>
           ))}
         </ul>
       </div>
@@ -74,60 +78,23 @@ function WorkCard({ item }: { item: Item }) {
 }
 
 const items: Item[] = [
-  {
-    url: 'https://picxara.com/',
-    title: 'Picxara — Remove Background',
-    text: 'Outil gratuit et ultra-rapide pour supprimer l’arrière-plan des images (PNG transparent, batch, qualité nette).',
-    alt: 'Miniature de Picxara (remove background)',
-    tags: ['BG Removal', 'Perf', 'UX']
-  },
-  {
-    url: 'https://alaahza.com/',
-    title: 'Alaahza — Apprentissage des langues',
-    text: 'Solution camerounaise multi-plateforme pour apprendre les langues : leçons, quiz et suivi de progression.',
-    alt: 'Miniature de Alaahza (apprentissage des langues)',
-    tags: ['EdTech', 'Multi-plateforme', 'A11y']
-  },
-  {
-    url: 'https://cay-vay.com/',
-    title: 'Cay-Vay — CV & optimisation',
-    text: 'Création et optimisation de CV : modèles propres, export rapide, conseils lisibilité/ATS.',
-    alt: 'Miniature de Cay-Vay (création et optimisation de CV)',
-    tags: ['CV', 'ATS', 'UX']
-  },
-  {
-    url: 'https://azura.network/',
-    title: 'Azura Network — Communauté gaming',
-    text: 'Plateforme de communauté de gaming : actualités, discussions, tournois, et outils pour joueurs passionnés.',
-    alt: 'Miniature de Azura Network (plateforme de communauté gaming)',
-    tags: ['Gaming', 'Community', 'WebApp']
-  },
-  {
-    url: 'https://tyrexdigital.com/',
-    title: 'Tyrex Digital — Agence digitale',
-    text: 'Agence numérique aidant les entreprises à concevoir, développer et propulser leurs projets digitaux avec impact.',
-    alt: 'Miniature de Tyrex Digital (agence digitale)',
-    tags: ['Agence', 'Design', 'Stratégie']
-  },
-  {
-    url: 'https://www.quable.com/',
-    title: 'Quable — PIM & DAM SaaS',
-    text: 'SaaS français de PIM/DAM pour centraliser, enrichir et diffuser données produits et médias sur tous les canaux.',
-    alt: 'Miniature de Quable (PIM/DAM)',
-    tags: ['PIM', 'DAM', 'SaaS']
-  },
+  { keyName: 'picxara', url: 'https://picxara.com/' },
+  { keyName: 'alaahza', url: 'https://alaahza.com/' },
+  { keyName: 'cayvay', url: 'https://cay-vay.com/' },
+  { keyName: 'azura', url: 'https://azura.network/' },
+  { keyName: 'tyrex', url: 'https://tyrexdigital.com/' },
+  { keyName: 'quable', url: 'https://www.quable.com/' },
 ]
 
-/** utilitaire async */
 function wait(ms: number) {
   return new Promise<void>((r) => setTimeout(r, ms))
 }
 
 export default function Works() {
+  const { t } = useTranslation()
   const reduce = useReducedMotion()
   const springy = cubicBezier(0.22, 1, 0.36, 1)
 
-  // same variants as Process
   const container: Variants = {
     hidden: { opacity: 0, y: reduce ? 0 : 24 },
     show: {
@@ -151,9 +118,8 @@ export default function Works() {
     },
   }
 
-  // auto-hover séquentiel
   const rootRef = useRef<HTMLDivElement | null>(null)
-  const inView = useInView(rootRef, { once: true, amount: 0.25 })
+  const inView = useInView(rootRef, { once: true, amount: 0.08 })
   const [active, setActive] = useState<number | null>(null)
 
   useEffect(() => {
@@ -168,15 +134,17 @@ export default function Works() {
       }
       setActive(null)
     })()
-    return () => { cancelled = true }
+    return () => {
+      cancelled = true
+    }
   }, [inView, reduce])
 
   return (
-    <section id="realisations" className="section works" aria-label="Réalisations">
+    <section id="realisations" className="section works" aria-label={t('worksSection.section_aria')}>
       <div className="container">
         <header className="section__head">
-          <h2 className="section__title">Réalisations</h2>
-          <p className="section__subtitle">Sélection de projets représentatifs (miniatures dynamiques).</p>
+          <h2 className="section__title">{t('worksSection.title')}</h2>
+          <p className="section__subtitle">{t('worksSection.subtitle')}</p>
         </header>
 
         <motion.div
@@ -184,14 +152,14 @@ export default function Works() {
           className="grid grid--3 works__grid"
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.25 }}
+          viewport={{ once: true, amount: 0.08, margin: '0px 0px -4% 0px' }}
           variants={container}
         >
           {items.map((it, i) => {
             const auto = active === i
             return (
               <motion.article
-                key={it.title}
+                key={it.keyName}
                 className={`card work ${auto ? 'is-autohover' : ''}`}
                 variants={item}
                 whileHover={{ y: -4, scale: 1.01 }}

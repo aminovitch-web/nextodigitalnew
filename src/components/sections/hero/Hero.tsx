@@ -1,9 +1,11 @@
-import NeonLayer from '@/components/effects/NeonField'
+﻿import NeonLayer from '@/components/effects/NeonField'
+import { useTranslation } from 'react-i18next'
 
 export default function Hero() {
+  const { t } = useTranslation()
+
   return (
-    <section className="hero" aria-label="Section de présentation">
-      {/* Neon blobs */}
+    <section className="hero" aria-label={t('hero.section_aria')}>
       <div className="neons" aria-hidden="true">
         <NeonLayer />
       </div>
@@ -11,23 +13,20 @@ export default function Hero() {
       <div className="container hero__inner">
         <div className="hero__content">
           <h1 className="hero__title">
-            Une vitrine moderne. Un résultat professionnel.{" "}
-            <span className="hero__highlight">Pour votre activité.</span>
+            {t('hero.title_before')}{' '}
+            <span className="hero__highlight">{t('hero.title_highlight')}</span>
           </h1>
 
-          <p className="hero__subtitle">
-            Votre site sur-mesure, rapide et accessible, pensé pour mettre votre activité en valeur.
-          </p>
+          <p className="hero__subtitle">{t('hero.subtitle')}</p>
 
           <div className="hero__actions">
-            <a href="#contact" className="btn btn--primary btn--lg">Parler de votre projet</a>
-            <a href="#realisations" className="btn btn--ghost btn--lg">Voir nos réalisations</a>
+            <a href="#contact" className="btn btn--primary btn--lg">{t('hero.cta_project')}</a>
+            <a href="#realisations" className="btn btn--ghost btn--lg">{t('hero.cta_works')}</a>
           </div>
         </div>
       </div>
 
-      {/* ⚡ DOUBLE FLECHE ANIMÉE */}
-      <a href="#services" className="scroll-hint" aria-label="Aller à la section suivante">
+      <a href="#services" className="scroll-hint" aria-label={t('hero.next_section_aria')}>
         <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
           <path
             d="M6 8l6 6l6-6M6 4l6 6l6-6"
@@ -39,7 +38,6 @@ export default function Hero() {
         </svg>
       </a>
 
-      {/* Wave */}
       <div className="wave" aria-hidden="true">
         <svg className="wave__svg" viewBox="0 0 1440 180" preserveAspectRatio="none">
           <defs>
