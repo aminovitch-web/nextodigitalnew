@@ -1,6 +1,6 @@
 ﻿import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { openAxeptioPreferences } from '@/components/privacy/axeptio'
+import { openKlaroPreferences } from '@/components/privacy/klaro'
 
 export default function Footer() {
   const { t } = useTranslation()
@@ -43,7 +43,7 @@ export default function Footer() {
               <a
                 href="/cookies"
                 onClick={(event) => {
-                  if (openAxeptioPreferences()) event.preventDefault()
+                  if (openKlaroPreferences()) event.preventDefault()
                 }}
               >
                 {t('footer.manage_cookies')}

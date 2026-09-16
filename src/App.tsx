@@ -16,7 +16,7 @@ import Works from '@/components/sections/works/Works'
 import CTA from '@/components/sections/cta/CTA'
 import Contact from '@/components/sections/contact/Contact'
 import LegalPage from '@/pages/Legal/LegalPage'
-import AxeptioConsent from '@/components/privacy/AxeptioConsent'
+import KlaroConsent from '@/components/privacy/KlaroConsent'
 
 function HomeContent() {
   const { t } = useTranslation()
@@ -119,7 +119,7 @@ export default function App() {
         <FadeIn as="footer" trigger="mount" duration={1.4} distance={24}>
           <Footer />
         </FadeIn>
-        <AxeptioConsent />
+        <KlaroConsent />
       </div>
     </BrowserRouter>
   )
