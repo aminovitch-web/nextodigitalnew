@@ -243,10 +243,13 @@ export default function Contact() {
           </button>
         </form>
 
-        <p className="contact__privacy">
-          {t('contact.privacy_notice')}{' '}
-          <a href="/politique-confidentialite">{t('contact.privacy_link')}</a>.
-        </p>
+        <div className="contact__details">
+          <p className="contact__privacy">
+            {t('contact.privacy_notice')}{' '}
+            <a href="/politique-confidentialite">{t('contact.privacy_link')}</a>.
+          </p>
+          <p className="contact__request-note">{t('contact.request_notice')}</p>
+        </div>
 
         <aside className="contact__trust card" aria-label={t('contact.trust_aria')}>
           <h3 className="contact__trust-title">{t('contact.trust_title')}</h3>

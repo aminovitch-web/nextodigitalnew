@@ -340,15 +340,16 @@
   }
 
 .legal-page__inner { max-width: 860px; }
+.legal-page__updated { margin: var(--space-3) 0 0; color: #3d2f26aa; font-size: 14px; }
 .legal-page__content { display: grid; gap: var(--space-6); line-height: 1.7; }
 .legal-page__content h2 { margin: 0 0 var(--space-2); font-size: 20px; }
 .legal-page__content p { margin: 0 0 var(--space-2); color: #3d2f26cc; }
-.contact__privacy { margin: -18px 0 24px; color: #3d2f26aa; font-size: 13px; }
+.legal-page__back { margin: var(--space-5) 0 0; }
+.legal-page__back a { color: #5b4636; }
+.contact__details { grid-area: details; }
+.contact__privacy { margin: 0; color: #3d2f26aa; font-size: 13px; }
 .contact__privacy a { color: #5b4636; }
-.cookie-consent { position: fixed; z-index: 20; right: 20px; bottom: 20px; max-width: 420px; padding: 16px; border: 1px solid #cdbf9d; border-radius: 14px; background: #fffdf8; box-shadow: 0 12px 32px rgba(78,52,46,.16); }
-.cookie-consent p { margin: 0 0 12px; color: #3d2f26; font-size: 13px; line-height: 1.5; }
-.cookie-consent a { color: #5b4636; }
-.cookie-consent__actions { display: flex; justify-content: flex-end; gap: 8px; }
+.contact__request-note { margin: 10px 0 0; color: #3d2f26aa; font-size: 13px; line-height: 1.55; }
 
   
   /* =========================
@@ -392,7 +393,6 @@
     .wave__svg{ height:96px; }
   .grid--3{ grid-template-columns:1fr; }
   .card{ padding:var(--space-4); border-radius:16px; }
-  .cookie-consent { right: 12px; bottom: 12px; left: 12px; max-width: none; }
   }
   
   .card{
@@ -697,7 +697,8 @@
     grid-template-areas:
       "head head"
       "pack pack"
-      "form info";
+      "form info"
+      "details info";
     gap:var(--space-8);
     align-items:start;
   }
@@ -796,6 +797,7 @@
         "head"
         "pack"
         "form"
+        "details"
         "info";
       gap:var(--space-6);
     }

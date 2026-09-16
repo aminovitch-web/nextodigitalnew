@@ -1,5 +1,6 @@
 ﻿import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { openAxeptioPreferences } from '@/components/privacy/axeptio'
 
 export default function Footer() {
   const { t } = useTranslation()
@@ -38,6 +39,16 @@ export default function Footer() {
             <li><a href="/mentions-legales">{t('footer.legal')}</a></li>
             <li><a href="/politique-confidentialite">{t('footer.privacy')}</a></li>
             <li><a href="/cookies">{t('footer.cookies')}</a></li>
+            <li>
+              <a
+                href="/cookies"
+                onClick={(event) => {
+                  if (openAxeptioPreferences()) event.preventDefault()
+                }}
+              >
+                {t('footer.manage_cookies')}
+              </a>
+            </li>
           </ul>
         </nav>
         <small className="footer__copy">{t('footer.copyright', { year, brand: t('brand.name') })}</small>

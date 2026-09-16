@@ -33,16 +33,12 @@
     "legal": "Legal notices",
     "privacy": "Privacy policy",
     "cookies": "Cookies",
+    "manage_cookies": "Manage cookies",
     "nav_aria": "Secondary navigation",
     "copyright": "© {{year}} {{brand}}. All rights reserved."
   },
-  "cookieConsent": {
-    "aria": "Cookie settings",
-    "message": "We use Google Analytics only with your consent.",
-    "learn_more": "Learn more",
-    "refuse": "Refuse",
-    "accept": "Accept",
-    "change_choice": "Change my choice"
+  "cookiePolicy": {
+    "manage_preferences": "Manage cookie preferences"
   },
   "hero": {
     "section_aria": "Presentation section",
@@ -231,6 +227,7 @@
     "submitting": "Sending...",
     "privacy_notice": "Information sent through this form is used only to reply to your request. Read our",
     "privacy_link": "privacy policy",
+    "request_notice": "Submitting this form is a request for contact or information; it is not an order or a contractual commitment.",
     "info": {
       "email_label": "Email:",
       "email_value": "Calyptix Development",
@@ -255,74 +252,127 @@
     }
   },
   "legalPages": {
+    "back_to_site": "Back to website",
     "legal": {
       "title": "Legal notices",
-      "intro": "Information about the publication and hosting of this website.",
+      "intro": "Available legal information for the Calyptix Développement website.",
+      "updated": "Last updated: 16 September 2026",
       "sections": [
         {
-          "heading": "Website publisher",
+          "heading": "Website concerned",
           "paragraphs": [
-            "[To complete: publisher name or company].",
-            "[To complete: address].",
-            "[To complete: email].",
-            "[To complete: SIRET or SIREN]."
+            "This website is operated under the name Calyptix Développement."
           ]
         },
         {
-          "heading": "Publication director",
-          "paragraphs": ["[To complete: publication director]."]
+          "heading": "Publication information",
+          "paragraphs": [
+            "This page presents the public information currently approved for the website. Additional regulatory information is made available when its publication has been confirmed by its owner.",
+            "For a request relating to the website, please use the contact form available on this page."
+          ]
         },
         {
           "heading": "Hosting",
-          "paragraphs": ["[To complete: hosting provider information]."]
+          "paragraphs": ["The website is deployed on Vercel infrastructure."]
+        },
+        {
+          "heading": "Intellectual property",
+          "paragraphs": [
+            "The website’s content, including text, graphical elements, logos and work examples, is protected by applicable intellectual-property rules.",
+            "Any unauthorised reproduction, representation, adaptation or use is prohibited unless prior permission or a legal exception applies."
+          ]
+        },
+        {
+          "heading": "External links and services",
+          "paragraphs": [
+            "The website may contain links to, or direct users towards, external services. Their content, practices and terms remain the responsibility of their respective publishers.",
+            "Data-processing and cookie arrangements are described in the privacy policy and Cookies page."
+          ]
         }
       ]
     },
     "privacy": {
       "title": "Privacy policy",
-      "intro": "This page explains how information sent through the website is used.",
+      "intro": "This page describes the processing identifiable in the website code and the decisions that still need to be formalised.",
+      "updated": "Last updated: 16 September 2026",
       "sections": [
         {
-          "heading": "Information collected",
-          "paragraphs": ["The form may collect your name, email address, phone number, requested service and message."]
+          "heading": "Scope",
+          "paragraphs": ["This policy covers visits to the Calyptix Développement website, requests sent through the contact form and use of the third-party services described below."]
         },
         {
-          "heading": "Purpose and use",
-          "paragraphs": ["This information is used only to reply to your request, clarify your needs and prepare a conversation or proposal."]
+          "heading": "Data handled through the form",
+          "paragraphs": ["The form may collect your name, email address, phone number, selected service or package and the content of your message. The selected package is sent with the request to help qualify it."]
         },
         {
-          "heading": "Access",
-          "paragraphs": ["The information is accessible to the Calyptix team handling your request and the form provider used to deliver the message."]
+          "heading": "Purposes and basis",
+          "paragraphs": [
+            "This data is used to reply to your request, prepare a discussion or proposal and follow up the pre-contractual relationship initiated by your message.",
+            "Analytics, when configured, is optional and operates only after your consent through Axeptio."
+          ]
         },
         {
-          "heading": "Retention",
-          "paragraphs": ["[To complete: retention period or criteria for contact requests]."]
+          "heading": "Recipients and providers",
+          "paragraphs": [
+            "Requests are intended for the people authorised to handle them for Calyptix Développement. They are transmitted through Web3Forms when you submit the contact form.",
+            "Calendly is involved only if you choose to open its appointment-booking service. Google Analytics is involved only if you accept the corresponding analytics service in Axeptio."
+          ]
+        },
+        {
+          "heading": "Transfers and technical logs",
+          "paragraphs": [
+            "Third-party services may process data from different countries under their own terms and safeguards. Consult their information before sharing sensitive data with them.",
+            "The website does not implement an application database or an in-house analytics log. The host and service providers may nevertheless retain technical logs in accordance with their own documentation."
+          ]
+        },
+        {
+          "heading": "Retention period",
+          "paragraphs": ["No retention period for contact requests is defined in the website code. A retention period or criteria must be decided and published before presenting a final policy."]
         },
         {
           "heading": "Your rights",
-          "paragraphs": ["You may request access to, correction of or deletion of your information, subject to applicable obligations."]
+          "paragraphs": [
+            "You may request access to, correction, erasure, restriction of, or objection to the processing of your data within the limits of applicable law. You may also withdraw consent for optional cookies at any time.",
+            "To exercise these rights or ask a question, use the contact form. You may also lodge a complaint with the CNIL."
+          ]
         },
         {
-          "heading": "Privacy contact",
-          "paragraphs": ["[To complete: email address for privacy questions]."]
+          "heading": "Security",
+          "paragraphs": ["The website limits the data requested through the form and does not embed a private key in client-side code. No online service can guarantee absolute security; avoid sending sensitive information through the form."]
         }
       ]
     },
     "cookies": {
       "title": "Cookies",
-      "intro": "The website uses an optional analytics tool, enabled only after your consent.",
+      "intro": "The website separates necessary storage from optional analytics.",
+      "updated": "Last updated: 16 September 2026",
       "sections": [
         {
-          "heading": "Analytics",
-          "paragraphs": ["Google Analytics may load after your consent to measure website traffic. You can accept or refuse it using the banner shown on your first visit."]
+          "heading": "Consent management",
+          "paragraphs": ["When Axeptio is configured for the website, it presents consent choices, saves your decision and lets you change or withdraw it. The “Manage cookies” link in the footer reopens this preference centre."]
         },
         {
-          "heading": "Necessary storage",
-          "paragraphs": ["The site uses browser local storage to remember your language choice and analytics preference."]
+          "heading": "Optional analytics",
+          "paragraphs": ["Google Analytics is loaded only after acceptance of the analytics service identified in Axeptio. If refused, the Google Analytics script is not loaded. If you withdraw consent, the website disables this measurement again."]
         },
         {
-          "heading": "Change your choice",
-          "paragraphs": ["Use the button below to change your choice about analytics."]
+          "heading": "Storage necessary for operation",
+          "paragraphs": ["The website uses browser local storage to remember the selected language, your manual language preference and, where applicable, a cached country value to offer an initial language. This storage is not used for advertising."]
+        },
+        {
+          "heading": "External services",
+          "paragraphs": [
+            "Fonts are loaded from Google Fonts. The form sends the data you submit to Web3Forms. Calendly opens only when you choose its appointment-booking link.",
+            "Some work images may be supplied by external services when local media is unavailable. Those services may apply their own cookies or technologies under their own terms."
+          ]
+        },
+        {
+          "heading": "Duration and record of choice",
+          "paragraphs": ["The retention period for a consent choice depends on the Axeptio configuration published for this website. It is not set in the source code and must be checked in the Axeptio dashboard before publication."]
+        },
+        {
+          "heading": "Change your preferences",
+          "paragraphs": ["Use the preference button when available or the “Manage cookies” link in the footer. If Axeptio is not configured yet, the website does not load Google Analytics."]
         }
       ]
     }

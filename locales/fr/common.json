@@ -33,16 +33,12 @@
     "legal": "Mentions légales",
     "privacy": "Politique de confidentialité",
     "cookies": "Cookies",
+    "manage_cookies": "Gérer mes cookies",
     "nav_aria": "Navigation secondaire",
     "copyright": "© {{year}} {{brand}}. Tous droits réservés."
   },
-  "cookieConsent": {
-    "aria": "Gestion des cookies",
-    "message": "Nous utilisons Google Analytics uniquement avec votre accord.",
-    "learn_more": "En savoir plus",
-    "refuse": "Refuser",
-    "accept": "Accepter",
-    "change_choice": "Modifier mon choix"
+  "cookiePolicy": {
+    "manage_preferences": "Gérer mes préférences de cookies"
   },
   "hero": {
     "section_aria": "Section de présentation",
@@ -231,6 +227,7 @@
     "submitting": "Envoi...",
     "privacy_notice": "Les informations transmises via ce formulaire sont utilisées uniquement pour répondre à votre demande. Consultez notre",
     "privacy_link": "politique de confidentialité",
+    "request_notice": "L’envoi de ce formulaire constitue une demande de contact ou d’information ; il ne vaut ni commande ni engagement contractuel.",
     "info": {
       "email_label": "Email :",
       "email_value": "Calyptix Développement",
@@ -255,74 +252,127 @@
     }
   },
   "legalPages": {
+    "back_to_site": "Retour au site",
     "legal": {
       "title": "Mentions légales",
-      "intro": "Informations relatives à l’édition et à l’hébergement du site.",
+      "intro": "Informations juridiques disponibles pour le site Calyptix Développement.",
+      "updated": "Dernière mise à jour : 16 septembre 2026",
       "sections": [
         {
-          "heading": "Éditeur du site",
+          "heading": "Site concerné",
           "paragraphs": [
-            "[À compléter : nom ou raison sociale de l’éditeur].",
-            "[À compléter : adresse].",
-            "[À compléter : email].",
-            "[À compléter : SIRET ou SIREN]."
+            "Le présent site est exploité sous le nom Calyptix Développement."
           ]
         },
         {
-          "heading": "Responsable de publication",
-          "paragraphs": ["[À compléter : nom du responsable de publication]."]
+          "heading": "Informations de publication",
+          "paragraphs": [
+            "Cette page présente les informations publiques actuellement validées pour le site. Les informations réglementaires complémentaires sont mises à disposition lorsque leur publication a été confirmée par leur titulaire.",
+            "Pour une demande liée au site, utilisez le formulaire de contact disponible sur cette page."
+          ]
         },
         {
           "heading": "Hébergement",
-          "paragraphs": ["[À compléter : informations de l’hébergeur]."]
+          "paragraphs": ["Le site est déployé sur l’infrastructure Vercel."]
+        },
+        {
+          "heading": "Propriété intellectuelle",
+          "paragraphs": [
+            "Les contenus du site, notamment les textes, éléments graphiques, logos et réalisations, sont protégés par les règles applicables de propriété intellectuelle.",
+            "Toute reproduction, représentation, adaptation ou exploitation non autorisée est interdite, sauf autorisation préalable ou exception prévue par la loi."
+          ]
+        },
+        {
+          "heading": "Liens et services externes",
+          "paragraphs": [
+            "Le site peut contenir des liens ou renvoyer vers des services externes. Leurs contenus, pratiques et conditions relèvent de la responsabilité de leurs éditeurs respectifs.",
+            "Les modalités de traitement des données et des cookies sont détaillées dans la politique de confidentialité et la page Cookies."
+          ]
         }
       ]
     },
     "privacy": {
       "title": "Politique de confidentialité",
-      "intro": "Cette page présente, de façon simple, l’utilisation des informations transmises via le site.",
+      "intro": "Cette page décrit les traitements identifiables dans le code du site et les décisions qui restent à formaliser.",
+      "updated": "Dernière mise à jour : 16 septembre 2026",
       "sections": [
         {
-          "heading": "Informations collectées",
-          "paragraphs": ["Le formulaire peut collecter votre nom, votre adresse email, votre numéro de téléphone, le service souhaité et le contenu de votre message."]
+          "heading": "Champ d’application",
+          "paragraphs": ["Cette politique concerne les visites du site Calyptix Développement, les demandes envoyées via le formulaire de contact et l’utilisation des services tiers décrits ci-dessous."]
         },
         {
-          "heading": "Finalité et utilisation",
-          "paragraphs": ["Ces informations servent uniquement à répondre à votre demande, préciser votre besoin et préparer un échange ou une proposition. Elles ne sont pas utilisées à d’autres fins dans le code actuel du site."]
+          "heading": "Données traitées via le formulaire",
+          "paragraphs": ["Le formulaire peut recueillir votre nom, votre adresse email, votre numéro de téléphone, le service ou forfait choisi et le contenu de votre message. Le forfait sélectionné est transmis avec la demande afin de la qualifier."]
         },
         {
-          "heading": "Accès aux informations",
-          "paragraphs": ["Les informations sont accessibles à l’équipe Calyptix chargée de traiter votre demande et au prestataire de formulaire utilisé par le site pour transmettre le message."]
+          "heading": "Finalités et fondement",
+          "paragraphs": [
+            "Ces données sont utilisées pour répondre à votre demande, préparer un échange ou une proposition et assurer le suivi de la relation précontractuelle initiée par votre message.",
+            "La mesure d’audience, lorsqu’elle est configurée, est facultative et ne fonctionne qu’après votre consentement via Axeptio."
+          ]
         },
         {
-          "heading": "Conservation",
-          "paragraphs": ["[À compléter : durée ou critères de conservation des demandes]."]
+          "heading": "Destinataires et prestataires",
+          "paragraphs": [
+            "Les demandes sont destinées aux personnes habilitées à les traiter pour Calyptix Développement. Elles sont transmises par Web3Forms lorsque vous envoyez le formulaire.",
+            "Calendly intervient uniquement si vous choisissez d’ouvrir son service de prise de rendez-vous. Google Analytics intervient uniquement si vous acceptez le service de mesure d’audience correspondant dans Axeptio."
+          ]
+        },
+        {
+          "heading": "Transferts et journaux techniques",
+          "paragraphs": [
+            "Les services tiers peuvent traiter des données depuis des pays différents selon leurs propres conditions et mesures de protection. Consultez leurs informations avant de leur communiquer des données sensibles.",
+            "Le site n’implémente pas de base de données applicative ni de journal analytique maison. L’hébergeur et les prestataires peuvent toutefois conserver des journaux techniques conformément à leurs propres documents."
+          ]
+        },
+        {
+          "heading": "Durée de conservation",
+          "paragraphs": ["Aucune durée de conservation des demandes n’est définie dans le code du site. Une durée ou des critères de conservation doivent être arrêtés et publiés avant de présenter une politique définitive."]
         },
         {
           "heading": "Vos droits",
-          "paragraphs": ["Vous pouvez demander l’accès, la rectification ou la suppression des informations vous concernant, sous réserve des obligations applicables."]
+          "paragraphs": [
+            "Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou l’opposition au traitement de vos données, dans les limites prévues par la réglementation. Vous pouvez également retirer votre consentement aux cookies facultatifs à tout moment.",
+            "Pour exercer ces droits ou poser une question, utilisez le formulaire de contact. Vous pouvez également introduire une réclamation auprès de la CNIL."
+          ]
         },
         {
-          "heading": "Contact confidentialité",
-          "paragraphs": ["[À compléter : adresse email à utiliser pour toute question relative à la confidentialité]."]
+          "heading": "Sécurité",
+          "paragraphs": ["Le site limite les données demandées au formulaire et n’intègre pas de clé privée dans le code client. Aucun service en ligne ne peut toutefois garantir une sécurité absolue ; évitez de transmettre des informations sensibles par le formulaire."]
         }
       ]
     },
     "cookies": {
       "title": "Cookies",
-      "intro": "Le site utilise un outil de mesure d’audience optionnel, activé uniquement après votre accord.",
+      "intro": "Le site sépare les stockages nécessaires de la mesure d’audience facultative.",
+      "updated": "Dernière mise à jour : 16 septembre 2026",
       "sections": [
         {
-          "heading": "Mesure d’audience",
-          "paragraphs": ["Google Analytics peut être chargé après votre consentement afin de mesurer la fréquentation du site. Vous pouvez accepter ou refuser cette mesure depuis le bandeau affiché lors de votre première visite."]
+          "heading": "Gestion du consentement",
+          "paragraphs": ["Lorsque Axeptio est configuré pour le site, il présente les choix de consentement, enregistre votre décision et permet de la modifier ou de la retirer. Le lien « Gérer mes cookies » du pied de page rouvre ce centre de préférences."]
         },
         {
-          "heading": "Cookies nécessaires",
-          "paragraphs": ["Le site utilise le stockage local du navigateur pour mémoriser la langue choisie et votre choix concernant la mesure d’audience."]
+          "heading": "Mesure d’audience facultative",
+          "paragraphs": ["Google Analytics n’est chargé qu’après l’acceptation du service d’analyse identifié dans Axeptio. En cas de refus, le script Google Analytics n’est pas chargé. Si vous retirez votre accord, le site désactive à nouveau cette mesure."]
         },
         {
-          "heading": "Modifier votre choix",
-          "paragraphs": ["Utilisez le bouton ci-dessous pour modifier votre choix concernant la mesure d’audience."]
+          "heading": "Stockages nécessaires au fonctionnement",
+          "paragraphs": ["Le site utilise le stockage local du navigateur pour mémoriser la langue choisie, votre préférence linguistique manuelle et, le cas échéant, une information de pays mise en cache afin de proposer une langue initiale. Ces stockages ne servent pas à la publicité."]
+        },
+        {
+          "heading": "Services externes",
+          "paragraphs": [
+            "Les polices sont chargées depuis Google Fonts. Le formulaire envoie les données que vous soumettez à Web3Forms. Calendly n’est ouvert que lorsque vous choisissez son lien de prise de rendez-vous.",
+            "Certaines images de réalisations peuvent être fournies par des services externes lorsque les médias locaux ne sont pas disponibles. Ces services peuvent appliquer leurs propres cookies ou technologies ; leurs conditions vous sont propres."
+          ]
+        },
+        {
+          "heading": "Durée et preuve du choix",
+          "paragraphs": ["La durée de conservation du choix de consentement dépend de la configuration publiée dans Axeptio pour ce site. Elle n’est pas fixée dans le code source et doit être vérifiée dans le tableau de bord Axeptio avant publication."]
+        },
+        {
+          "heading": "Modifier vos préférences",
+          "paragraphs": ["Utilisez le bouton de préférences lorsqu’il est disponible ou le lien « Gérer mes cookies » du pied de page. Si Axeptio n’est pas encore configuré, aucune mesure d’audience Google Analytics n’est chargée par le site."]
         }
       ]
     }
