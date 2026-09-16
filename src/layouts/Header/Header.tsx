@@ -6,6 +6,28 @@ type LanguageSwitcherProps = {
   onSelect?: () => void
 }
 
+function LanguageFlag({ language }: { language: 'fr' | 'en' }) {
+  if (language === 'fr') {
+    return (
+      <svg data-language-flag="fr" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" focusable="false">
+        <path fill="#002395" d="M0 0h6v12H0z" />
+        <path fill="#fff" d="M6 0h6v12H6z" />
+        <path fill="#ED2939" d="M12 0h6v12h-6z" />
+      </svg>
+    )
+  }
+
+  return (
+    <svg data-language-flag="en" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" focusable="false">
+      <path fill="#012169" d="M0 0h18v12H0z" />
+      <path fill="#fff" d="m0 0 18 12M18 0 0 12" stroke="#fff" strokeWidth="2.4" />
+      <path fill="#C8102E" d="m0 0 18 12M18 0 0 12" stroke="#C8102E" strokeWidth="1.1" />
+      <path fill="#fff" d="M7 0h4v12H7zM0 4h18v4H0z" />
+      <path fill="#C8102E" d="M8 0h2v12H8zM0 5h18v2H0z" />
+    </svg>
+  )
+}
+
 export function LanguageSwitcher({ onSelect }: LanguageSwitcherProps) {
   const { t, i18n } = useTranslation()
   const activeLang = i18n.resolvedLanguage?.startsWith('en') ? 'en' : 'fr'
@@ -29,7 +51,7 @@ export function LanguageSwitcher({ onSelect }: LanguageSwitcherProps) {
         title={t('header.lang_fr')}
         onClick={() => switchLanguage('fr')}
       >
-        🇫🇷 FR
+        <LanguageFlag language="fr" /> FR
       </button>
       <button
         type="button"
@@ -38,7 +60,7 @@ export function LanguageSwitcher({ onSelect }: LanguageSwitcherProps) {
         title={t('header.lang_en')}
         onClick={() => switchLanguage('en')}
       >
-        🇬🇧 EN
+        <LanguageFlag language="en" /> EN
       </button>
     </div>
   )
