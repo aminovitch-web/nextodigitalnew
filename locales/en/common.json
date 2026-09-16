@@ -36,6 +36,14 @@
     "nav_aria": "Secondary navigation",
     "copyright": "© {{year}} {{brand}}. All rights reserved."
   },
+  "cookieConsent": {
+    "aria": "Cookie settings",
+    "message": "We use Google Analytics only with your consent.",
+    "learn_more": "Learn more",
+    "refuse": "Refuse",
+    "accept": "Accept",
+    "change_choice": "Change my choice"
+  },
   "hero": {
     "section_aria": "Presentation section",
     "title_before": "A useful website for your business.",
@@ -244,6 +252,79 @@
       "error": "Error.",
       "network_error": "Connection failed.",
       "pack_removed": "Plan removed"
+    }
+  },
+  "legalPages": {
+    "legal": {
+      "title": "Legal notices",
+      "intro": "Information about the publication and hosting of this website.",
+      "sections": [
+        {
+          "heading": "Website publisher",
+          "paragraphs": [
+            "[To complete: publisher name or company].",
+            "[To complete: address].",
+            "[To complete: email].",
+            "[To complete: SIRET or SIREN]."
+          ]
+        },
+        {
+          "heading": "Publication director",
+          "paragraphs": ["[To complete: publication director]."]
+        },
+        {
+          "heading": "Hosting",
+          "paragraphs": ["[To complete: hosting provider information]."]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "This page explains how information sent through the website is used.",
+      "sections": [
+        {
+          "heading": "Information collected",
+          "paragraphs": ["The form may collect your name, email address, phone number, requested service and message."]
+        },
+        {
+          "heading": "Purpose and use",
+          "paragraphs": ["This information is used only to reply to your request, clarify your needs and prepare a conversation or proposal."]
+        },
+        {
+          "heading": "Access",
+          "paragraphs": ["The information is accessible to the Calyptix team handling your request and the form provider used to deliver the message."]
+        },
+        {
+          "heading": "Retention",
+          "paragraphs": ["[To complete: retention period or criteria for contact requests]."]
+        },
+        {
+          "heading": "Your rights",
+          "paragraphs": ["You may request access to, correction of or deletion of your information, subject to applicable obligations."]
+        },
+        {
+          "heading": "Privacy contact",
+          "paragraphs": ["[To complete: email address for privacy questions]."]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies",
+      "intro": "The website uses an optional analytics tool, enabled only after your consent.",
+      "sections": [
+        {
+          "heading": "Analytics",
+          "paragraphs": ["Google Analytics may load after your consent to measure website traffic. You can accept or refuse it using the banner shown on your first visit."]
+        },
+        {
+          "heading": "Necessary storage",
+          "paragraphs": ["The site uses browser local storage to remember your language choice and analytics preference."]
+        },
+        {
+          "heading": "Change your choice",
+          "paragraphs": ["Use the button below to change your choice about analytics."]
+        }
+      ]
     }
   },
   "testimonials": {

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
 const CONSENT_KEY = 'calyptix_analytics_consent'
 
@@ -25,6 +26,7 @@ declare global {
 }
 
 export default function CookieConsent() {
+  const { t } = useTranslation()
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
@@ -46,11 +48,11 @@ export default function CookieConsent() {
   if (!visible) return null
 
   return (
-    <aside className="cookie-consent" aria-label="Gestion des cookies">
-      <p>Nous utilisons Google Analytics uniquement avec votre accord. <a href="/cookies">En savoir plus</a>.</p>
+    <aside className="cookie-consent" aria-label={t('cookieConsent.aria')}>
+      <p>{t('cookieConsent.message')} <a href="/cookies">{t('cookieConsent.learn_more')}</a>.</p>
       <div className="cookie-consent__actions">
-        <button type="button" className="btn btn--sm btn--ghost" onClick={() => choose(false)}>Refuser</button>
-        <button type="button" className="btn btn--sm btn--primary" onClick={() => choose(true)}>Accepter</button>
+        <button type="button" className="btn btn--sm btn--ghost" onClick={() => choose(false)}>{t('cookieConsent.refuse')}</button>
+        <button type="button" className="btn btn--sm btn--primary" onClick={() => choose(true)}>{t('cookieConsent.accept')}</button>
       </div>
     </aside>
   )

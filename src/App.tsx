@@ -37,8 +37,6 @@ function HomeContent() {
         {t('app.skip_to_content')}
       </a>
 
-      <Header />
-
       <main id="contenu">
         <FadeIn as="section" trigger="mount" duration={1.4} distance={36}>
           <Hero />
