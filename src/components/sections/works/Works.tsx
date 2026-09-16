@@ -8,7 +8,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-type ItemKey = 'picxara' | 'alaahza' | 'cayvay' | 'azura' | 'tyrex' | 'quable'
+type ItemKey = 'cayvay' | 'tyrex' | 'quable'
 
 type Item = {
   keyName: ItemKey
@@ -111,10 +111,7 @@ function WorkCard({ item }: { item: Item }) {
 }
 
 const items: Item[] = [
-  { keyName: 'picxara', url: 'https://picxara.com/', fallback: '/works/picxara.png' },
-  { keyName: 'alaahza', url: 'https://alaahza.com/', fallback: '/works/alaahza.png' },
   { keyName: 'cayvay', url: 'https://cay-vay.com/', fallback: '/works/cayvay.png' },
-  { keyName: 'azura', url: 'https://azura.network/', fallback: '/works/azura.png' },
   { keyName: 'tyrex', url: 'https://tyrexdigital.com/', fallback: '/works/tyrex.png' },
   { keyName: 'quable', url: 'https://www.quable.com/', fallback: '/works/quable.png' },
 ]

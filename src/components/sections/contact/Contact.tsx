@@ -63,9 +63,7 @@ export default function Contact() {
   const selectedPack = usePackStore((s) => s.selectedPack)
   const clearPack = usePackStore((s) => s.clearPack)
 
-  const WEB3_KEY =
-    import.meta.env.VITE_WEB3FORMS_KEY ||
-    'd9e96b34-62fe-4412-9a2b-1a51713496ae'
+  const WEB3_KEY = import.meta.env.VITE_WEB3FORMS_KEY
 
   const getPackLabel = useCallback(
     (packId: keyof typeof packStyles) => t(`pricing.packs.${packId}.title`),
@@ -107,6 +105,7 @@ export default function Contact() {
       if (!isEmail(email)) return toast.error(t('contact.toasts.invalid_email'))
       if (!isPhone(phone)) return toast.error(t('contact.toasts.invalid_phone'))
       if (!name || !message) return toast.error(t('contact.toasts.required_missing'))
+      if (!WEB3_KEY) return toast.error(t('contact.toasts.configuration_missing'))
 
       data.set('service', service)
 
@@ -243,6 +242,11 @@ export default function Contact() {
             {status === 'loading' ? t('contact.submitting') : t('contact.submit')}
           </button>
         </form>
+
+        <p className="contact__privacy">
+          {t('contact.privacy_notice')}{' '}
+          <a href="/politique-confidentialite">{t('contact.privacy_link')}</a>.
+        </p>
 
         <aside className="contact__trust card" aria-label={t('contact.trust_aria')}>
           <h3 className="contact__trust-title">{t('contact.trust_title')}</h3>

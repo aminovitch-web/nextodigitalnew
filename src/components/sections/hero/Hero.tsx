@@ -26,18 +26,6 @@ export default function Hero() {
         </div>
       </div>
 
-      <a href="#services" className="scroll-hint" aria-label={t('hero.next_section_aria')}>
-        <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            d="M6 8l6 6l6-6M6 4l6 6l6-6"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
-      </a>
-
       <div className="wave" aria-hidden="true">
         <svg className="wave__svg" viewBox="0 0 1440 180" preserveAspectRatio="none">
           <defs>

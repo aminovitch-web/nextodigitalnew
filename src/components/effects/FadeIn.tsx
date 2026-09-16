@@ -88,7 +88,7 @@ export default function FadeIn<T extends Tag = 'div'>({
     footer: motion.footer,
     div: motion.div,
   } as const
-  const Comp = (tagMap[(as ?? 'div') as Tag]) as any
+  const Comp: React.ElementType = tagMap[as ?? 'div']
 
   const baseProps =
     trigger === 'view'
@@ -109,7 +109,7 @@ export default function FadeIn<T extends Tag = 'div'>({
     <Comp
       className={className}
       variants={variants}
-      style={{ willChange, ...(style as any) }}
+      style={{ willChange, ...style }}
       {...baseProps}
       {...rest}
     >

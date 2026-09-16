@@ -31,10 +31,13 @@ export default function Footer() {
         </div>
         <nav className="footer__nav" aria-label={t('footer.nav_aria')}>
           <ul className="footer__list">
-            <li><a href="#services">{t('common.services')}</a></li>
-            <li><a href="#equipe">{t('common.team')}</a></li>
-            <li><a href="#realisations">{t('common.works')}</a></li>
-            <li><a href="#contact">{t('common.contact')}</a></li>
+            <li><a href="/#services">{t('common.services')}</a></li>
+            <li><a href="/#equipe">{t('common.team')}</a></li>
+            <li><a href="/#realisations">{t('common.works')}</a></li>
+            <li><a href="/#contact">{t('common.contact')}</a></li>
+            <li><a href="/mentions-legales">{t('footer.legal')}</a></li>
+            <li><a href="/politique-confidentialite">{t('footer.privacy')}</a></li>
+            <li><a href="/cookies">{t('footer.cookies')}</a></li>
           </ul>
         </nav>
         <small className="footer__copy">{t('footer.copyright', { year, brand: t('brand.name') })}</small>

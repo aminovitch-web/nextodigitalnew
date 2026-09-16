@@ -29,41 +29,44 @@
   "footer": {
     "aria": "Footer",
     "back_to_top": "Back to top",
-    "text": "Elegant, accessible and fast websites.",
+    "text": "Clear, accessible and fast websites.",
+    "legal": "Legal notices",
+    "privacy": "Privacy policy",
+    "cookies": "Cookies",
     "nav_aria": "Secondary navigation",
     "copyright": "© {{year}} {{brand}}. All rights reserved."
   },
   "hero": {
     "section_aria": "Presentation section",
-    "title_before": "A modern showcase. A professional result.",
-    "title_highlight": "For your business.",
-    "subtitle": "A custom website that is fast and accessible, designed to highlight your business.",
+    "title_before": "A useful website for your business.",
+    "title_highlight": "Clear, fast and well built.",
+    "subtitle": "Calyptix creates websites and web applications for companies, professionals and independent workers.",
     "cta_project": "Talk about your project",
     "cta_works": "View our work",
     "next_section_aria": "Go to next section"
   },
   "servicesSection": {
-    "section_aria": "Services and outcomes",
-    "title": "Concrete results",
-    "subtitle": "Clear, fast and reliable websites built with modern and stable technologies.",
+    "section_aria": "Our services",
+    "title": "Our services",
+    "subtitle": "We design clear interfaces, fast websites and a technical foundation that is easy to evolve.",
     "cards": {
       "design": {
         "title": "Design & UX",
-        "text": "Clean, modern design to present your business clearly and professionally."
+        "text": "A readable interface that helps visitors understand your business and take the next step."
       },
       "dev": {
         "title": "Web Development",
-        "text": "Fast, stable and pleasant websites built with modern technologies."
+        "text": "Fast websites and applications designed to work simply on mobile and desktop."
       },
       "seo": {
         "title": "Google Visibility",
-        "text": "Clean structure and SEO best practices to improve your presence on Google."
+        "text": "A structure search engines can understand, with the SEO foundations needed to be found on Google."
       }
     }
   },
   "process": {
     "section_aria": "Our process",
-    "title": "Process",
+    "title": "Our method",
     "subtitle": "A clear workflow in 4 steps.",
     "steps": {
       "step1": {
@@ -71,15 +74,15 @@
         "text": "We discuss your project, your needs and your expectations. Response within 24h."
       },
       "step2": {
-        "title": "Discovery call",
+        "title": "First conversation",
         "text": "A 20–30 minute call to understand your business and define what you need."
       },
       "step3": {
-        "title": "Plan & validation",
-        "text": "We present a simple plan: pages, style, timeline and price. You approve → we start."
+        "title": "Design and validation",
+        "text": "We define the pages, style, timeline and price. Development starts after your approval."
       },
       "step4": {
-        "title": "Launch & follow-up",
+        "title": "Launch and follow-up",
         "text": "Your website goes live. We remain available for adjustments and follow-up."
       }
     },
@@ -139,9 +142,6 @@
     "section_aria": "Our team",
     "title": "Team",
     "subtitle": "Two profiles, one standard: quality.",
-    "toggle_aria": "Skills display mode",
-    "toggle_badges": "Badges",
-    "toggle_logos": "Logos",
     "skills_logos_aria": "Skills (logos)",
     "skills_badges_aria": "Skills (badges)",
     "linkedin_title": "LinkedIn",
@@ -150,17 +150,15 @@
         "alt": "Portrait of Amine",
         "name": "Amine",
         "role": "Full-Stack Developer",
-        "bio": "Robust architecture, clean interfaces, performance and accessibility. Clear docs, precise delivery.",
-        "linkedin_aria": "Amine's LinkedIn",
-        "tags": ["React", "TypeScript", "NestJS", "PostgreSQL"]
+        "bio": "Amine works across front-end and back-end development, APIs and architecture. He also focuses on performance, accessibility and clear documentation.",
+        "linkedin_aria": "Amine's LinkedIn"
       },
       "alban": {
         "alt": "Portrait of Alban",
         "name": "Alban",
-        "role": "Lead Developer — React Expert",
-        "bio": "Reusable design systems, CI/CD pipelines, front-end optimization, quality and strict typing.",
-        "linkedin_aria": "Alban's LinkedIn",
-        "tags": ["React", "Framer Motion", "DX", "QA"]
+        "role": "Lead Developer / React Expert",
+        "bio": "Alban leads development with React and TypeScript, reusable design systems and CI/CD pipelines, with a strong focus on front-end quality.",
+        "linkedin_aria": "Alban's LinkedIn"
       }
     }
   },
@@ -170,29 +168,11 @@
     "subtitle": "Selection of representative projects (dynamic thumbnails).",
     "open_aria": "Open {{title}}",
     "items": {
-      "picxara": {
-        "title": "Picxara: Remove Background",
-        "text": "Free and ultra-fast tool to remove image backgrounds (transparent PNG, batch mode, sharp quality).",
-        "alt": "Thumbnail of Picxara (remove background)",
-        "tags": ["BG Removal", "Perf", "UX"]
-      },
-      "alaahza": {
-        "title": "Alaahza: Language learning",
-        "text": "A multi-platform solution from Cameroon to learn languages: lessons, quizzes and progress tracking.",
-        "alt": "Thumbnail of Alaahza (language learning)",
-        "tags": ["EdTech", "Multi-platform", "A11y"]
-      },
       "cayvay": {
         "title": "Cay-Vay: Resume creation & optimization",
         "text": "Resume creation and optimization: clean templates, quick export, readability/ATS guidance.",
         "alt": "Thumbnail of Cay-Vay (resume creation and optimization)",
         "tags": ["CV", "ATS", "UX"]
-      },
-      "azura": {
-        "title": "Azura Network: Gaming community",
-        "text": "Gaming community platform: news, discussions, tournaments and tools for passionate players.",
-        "alt": "Thumbnail of Azura Network (gaming community platform)",
-        "tags": ["Gaming", "Community", "WebApp"]
       },
       "tyrex": {
         "title": "Tyrex Development: Digital agency",
@@ -241,6 +221,8 @@
     "service_options": ["Showcase website", "React app", "Design system", "Technical SEO"],
     "submit": "Send",
     "submitting": "Sending...",
+    "privacy_notice": "Information sent through this form is used only to reply to your request. Read our",
+    "privacy_link": "privacy policy",
     "info": {
       "email_label": "Email:",
       "email_value": "Calyptix Development",
@@ -256,6 +238,7 @@
       "invalid_email": "Invalid email.",
       "invalid_phone": "Invalid phone number.",
       "required_missing": "Required fields are missing.",
+      "configuration_missing": "The contact form is not configured.",
       "loading": "Sending...",
       "sent": "Message sent!",
       "error": "Error.",
