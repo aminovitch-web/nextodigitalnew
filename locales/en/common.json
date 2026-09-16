@@ -308,14 +308,14 @@
           "heading": "Purposes and basis",
           "paragraphs": [
             "This data is used to reply to your request, prepare a discussion or proposal and follow up the pre-contractual relationship initiated by your message.",
-            "Analytics, when configured, is optional and operates only after your consent through Axeptio."
+            "Analytics, when configured, is optional and operates only after your consent through Klaro, the open-source consent manager integrated locally into the website."
           ]
         },
         {
           "heading": "Recipients and providers",
           "paragraphs": [
             "Requests are intended for the people authorised to handle them for Calyptix Développement. They are transmitted through Web3Forms when you submit the contact form.",
-            "Calendly is involved only if you choose to open its appointment-booking service. Google Analytics is involved only if you accept the corresponding analytics service in Axeptio."
+            "Calendly is involved only if you choose to open its appointment-booking service. Google Analytics is involved only if you accept the corresponding analytics service in Klaro."
           ]
         },
         {
@@ -348,16 +348,20 @@
       "updated": "Last updated: 16 September 2026",
       "sections": [
         {
-          "heading": "Consent management",
-          "paragraphs": ["When Axeptio is configured for the website, it presents consent choices, saves your decision and lets you change or withdraw it. The “Manage cookies” link in the footer reopens this preference centre."]
-        },
-        {
-          "heading": "Optional analytics",
-          "paragraphs": ["Google Analytics is loaded only after acceptance of the analytics service identified in Axeptio. If refused, the Google Analytics script is not loaded. If you withdraw consent, the website disables this measurement again."]
+          "heading": "What is a cookie?",
+          "paragraphs": ["A cookie is a small file stored by your browser. Other local browser storage can also remember preferences needed for the website to work properly."]
         },
         {
           "heading": "Storage necessary for operation",
           "paragraphs": ["The website uses browser local storage to remember the selected language, your manual language preference and, where applicable, a cached country value to offer an initial language. This storage is not used for advertising."]
+        },
+        {
+          "heading": "Consent management",
+          "paragraphs": ["Consent preferences are managed locally in your browser by Klaro, an open-source manager integrated into the website. It stores your decision in a consent cookie and lets you change or withdraw it. The “Manage cookies” link in the footer reopens this preference centre."]
+        },
+        {
+          "heading": "Analytics and Google Analytics",
+          "paragraphs": ["Google Analytics is optional. Its script is loaded only after you accept analytics in Klaro. If you refuse, no Google Analytics script is loaded. If you withdraw consent, the website stops this measurement for subsequent use and removes Google Analytics cookies accessible from this domain where technically possible."]
         },
         {
           "heading": "External services",
@@ -367,12 +371,16 @@
           ]
         },
         {
-          "heading": "Duration and record of choice",
-          "paragraphs": ["The retention period for a consent choice depends on the Axeptio configuration published for this website. It is not set in the source code and must be checked in the Axeptio dashboard before publication."]
+          "heading": "Retention period",
+          "paragraphs": ["The Klaro consent cookie is configured to keep your choice for 120 days. Retention periods applied by Google Analytics, Web3Forms, Calendly, Google Fonts or other external services are governed by their own policies."]
         },
         {
           "heading": "Change your preferences",
-          "paragraphs": ["Use the preference button when available or the “Manage cookies” link in the footer. If Axeptio is not configured yet, the website does not load Google Analytics."]
+          "paragraphs": ["Use this page’s preference button or the “Manage cookies” link in the footer to change or withdraw your consent. Refusal and withdrawal prevent Google Analytics from loading in the future."]
+        },
+        {
+          "heading": "Contact and last update",
+          "paragraphs": ["For questions about your preferences or data, use the contact form. Last updated: 16 September 2026."]
         }
       ]
     }

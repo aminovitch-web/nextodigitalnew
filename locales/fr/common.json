@@ -308,14 +308,14 @@
           "heading": "Finalités et fondement",
           "paragraphs": [
             "Ces données sont utilisées pour répondre à votre demande, préparer un échange ou une proposition et assurer le suivi de la relation précontractuelle initiée par votre message.",
-            "La mesure d’audience, lorsqu’elle est configurée, est facultative et ne fonctionne qu’après votre consentement via Axeptio."
+            "La mesure d’audience, lorsqu’elle est configurée, est facultative et ne fonctionne qu’après votre consentement via Klaro, le gestionnaire de consentement open source intégré localement au site."
           ]
         },
         {
           "heading": "Destinataires et prestataires",
           "paragraphs": [
             "Les demandes sont destinées aux personnes habilitées à les traiter pour Calyptix Développement. Elles sont transmises par Web3Forms lorsque vous envoyez le formulaire.",
-            "Calendly intervient uniquement si vous choisissez d’ouvrir son service de prise de rendez-vous. Google Analytics intervient uniquement si vous acceptez le service de mesure d’audience correspondant dans Axeptio."
+            "Calendly intervient uniquement si vous choisissez d’ouvrir son service de prise de rendez-vous. Google Analytics intervient uniquement si vous acceptez le service de mesure d’audience correspondant dans Klaro."
           ]
         },
         {
@@ -348,16 +348,20 @@
       "updated": "Dernière mise à jour : 16 septembre 2026",
       "sections": [
         {
-          "heading": "Gestion du consentement",
-          "paragraphs": ["Lorsque Axeptio est configuré pour le site, il présente les choix de consentement, enregistre votre décision et permet de la modifier ou de la retirer. Le lien « Gérer mes cookies » du pied de page rouvre ce centre de préférences."]
-        },
-        {
-          "heading": "Mesure d’audience facultative",
-          "paragraphs": ["Google Analytics n’est chargé qu’après l’acceptation du service d’analyse identifié dans Axeptio. En cas de refus, le script Google Analytics n’est pas chargé. Si vous retirez votre accord, le site désactive à nouveau cette mesure."]
+          "heading": "Qu’est-ce qu’un cookie ?",
+          "paragraphs": ["Un cookie est un petit fichier enregistré par votre navigateur. D’autres stockages locaux du navigateur peuvent aussi mémoriser des préférences nécessaires au bon fonctionnement du site."]
         },
         {
           "heading": "Stockages nécessaires au fonctionnement",
           "paragraphs": ["Le site utilise le stockage local du navigateur pour mémoriser la langue choisie, votre préférence linguistique manuelle et, le cas échéant, une information de pays mise en cache afin de proposer une langue initiale. Ces stockages ne servent pas à la publicité."]
+        },
+        {
+          "heading": "Gestion du consentement",
+          "paragraphs": ["Les préférences de consentement sont gérées localement dans votre navigateur par Klaro, un gestionnaire open source intégré au site. Il enregistre votre décision dans un cookie de consentement et permet de la modifier ou de la retirer. Le lien « Gérer mes cookies » du pied de page rouvre ce centre de préférences."]
+        },
+        {
+          "heading": "Mesure d’audience et Google Analytics",
+          "paragraphs": ["Google Analytics est facultatif. Son script n’est chargé qu’après l’acceptation de la mesure d’audience dans Klaro. En cas de refus, aucun script Google Analytics n’est chargé. Si vous retirez votre accord, le site désactive cette mesure pour la suite et supprime les cookies Google Analytics accessibles depuis ce domaine lorsque cela est techniquement possible."]
         },
         {
           "heading": "Services externes",
@@ -367,12 +371,16 @@
           ]
         },
         {
-          "heading": "Durée et preuve du choix",
-          "paragraphs": ["La durée de conservation du choix de consentement dépend de la configuration publiée dans Axeptio pour ce site. Elle n’est pas fixée dans le code source et doit être vérifiée dans le tableau de bord Axeptio avant publication."]
+          "heading": "Durée de conservation",
+          "paragraphs": ["Le cookie de consentement Klaro est configuré pour conserver votre choix pendant 120 jours. Les durées appliquées par Google Analytics, Web3Forms, Calendly, Google Fonts ou d’autres services externes relèvent de leurs propres politiques."]
         },
         {
           "heading": "Modifier vos préférences",
-          "paragraphs": ["Utilisez le bouton de préférences lorsqu’il est disponible ou le lien « Gérer mes cookies » du pied de page. Si Axeptio n’est pas encore configuré, aucune mesure d’audience Google Analytics n’est chargée par le site."]
+          "paragraphs": ["Utilisez le bouton de préférences de cette page ou le lien « Gérer mes cookies » du pied de page pour modifier ou retirer votre consentement. Le refus et le retrait du consentement empêchent le chargement ultérieur de Google Analytics."]
+        },
+        {
+          "heading": "Contact et dernière mise à jour",
+          "paragraphs": ["Pour une question sur vos préférences ou vos données, utilisez le formulaire de contact. Dernière mise à jour : 16 septembre 2026."]
         }
       ]
     }

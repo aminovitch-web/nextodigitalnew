@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-import { isAxeptioConfigured, openAxeptioPreferences } from '@/components/privacy/axeptio'
+import { openKlaroPreferences } from '@/components/privacy/klaro'
 
 type LegalType = 'legal' | 'privacy' | 'cookies'
 
@@ -14,7 +14,7 @@ type LegalSection = {
 // repository data, third-party services or personal information.
 
 export default function LegalPage({ type }: { type: LegalType }) {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const pageKey = `legalPages.${type}`
   const title = t(`${pageKey}.title`)
   const intro = t(`${pageKey}.intro`)
@@ -41,8 +41,8 @@ export default function LegalPage({ type }: { type: LegalType }) {
               {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             </section>
           ))}
-          {type === 'cookies' && isAxeptioConfigured(i18n.resolvedLanguage || i18n.language) && (
-            <button type="button" className="btn btn--sm btn--ghost legal-page__cookie-settings" onClick={openAxeptioPreferences}>
+          {type === 'cookies' && (
+            <button type="button" className="btn btn--sm btn--ghost legal-page__cookie-settings" onClick={openKlaroPreferences}>
               {t('cookiePolicy.manage_preferences')}
             </button>
           )}
