@@ -8,7 +8,6 @@
     "pricing": "Pricing",
     "team": "Team",
     "works": "Work",
-    "testimonials": "Testimonials",
     "contact": "Contact",
     "cta_quote": "Request a quote"
   },
@@ -384,27 +383,5 @@
         }
       ]
     }
-  },
-  "testimonials": {
-    "section_aria": "Client testimonials",
-    "title": "They recommend us",
-    "subtitle": "Smooth collaboration, clean deliverables.",
-    "items": [
-      {
-        "quote": "“Solid front-end architecture and measurable outcomes.”",
-        "name": "Julie M.",
-        "role": "Co-founder, Studio B."
-      },
-      {
-        "quote": "“Load times cut by 3, with a clear user journey.”",
-        "name": "Charles L.",
-        "role": "CEO, SaaS C."
-      },
-      {
-        "quote": "“Precise design, zero technical debt.”",
-        "name": "Hélène M.",
-        "role": "Marketing, Firm A."
-      }
-    ]
   }
 }
