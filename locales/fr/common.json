@@ -8,7 +8,6 @@
     "pricing": "Tarifs",
     "team": "Équipe",
     "works": "Réalisations",
-    "testimonials": "Témoignages",
     "contact": "Contact",
     "cta_quote": "Demander un devis"
   },
@@ -384,27 +383,5 @@
         }
       ]
     }
-  },
-  "testimonials": {
-    "section_aria": "Témoignages clients",
-    "title": "Ils recommandent",
-    "subtitle": "Des collaborations simples, des livrables propres.",
-    "items": [
-      {
-        "quote": "“Architecture front solide et résultats mesurables.”",
-        "name": "Julie M.",
-        "role": "Co-fondatrice, Studio B."
-      },
-      {
-        "quote": "“Temps de chargement divisés par 3, parcours clair.”",
-        "name": "Charles L.",
-        "role": "CEO, SaaS C."
-      },
-      {
-        "quote": "“Design précis, aucune dette technique.”",
-        "name": "Hélène M.",
-        "role": "Marketing, Cabinet A."
-      }
-    ]
   }
 }

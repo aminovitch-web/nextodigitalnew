@@ -33,16 +33,10 @@ const esc = (v: string) =>
 
 const inlineFallback = (title: string) => {
   const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 900'>
-  <defs>
-    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
-      <stop offset='0%' stop-color='#f4f1ea'/>
-      <stop offset='100%' stop-color='#ede7da'/>
-    </linearGradient>
-  </defs>
-  <rect width='1200' height='900' fill='url(#g)'/>
+  <rect width='1200' height='900' fill='#f4f1ea'/>
   <rect x='46' y='46' width='1108' height='808' rx='22' fill='none' stroke='#cdbf9d' stroke-width='4'/>
-  <text x='80' y='134' font-family='Inter, Arial, sans-serif' font-size='52' font-weight='700' fill='#5b4636'>${esc(title)}</text>
-  <text x='80' y='188' font-family='Inter, Arial, sans-serif' font-size='30' fill='#6b5a4d'>Miniature locale de secours</text>
+  <text x='80' y='134' font-family='IBM Plex Sans, Arial, sans-serif' font-size='52' font-weight='700' fill='#5b4636'>${esc(title)}</text>
+  <text x='80' y='188' font-family='IBM Plex Sans, Arial, sans-serif' font-size='30' fill='#6b5a4d'>Miniature locale de secours</text>
   </svg>`
 
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`
@@ -100,11 +94,7 @@ function WorkCard({ item }: { item: Item }) {
           </a>
         </h3>
         <p className="work__text">{t(`${baseKey}.text`)}</p>
-        <ul className="tags">
-          {tags.map((tag) => (
-            <li className="tag" key={tag}>{tag}</li>
-          ))}
-        </ul>
+        <p className="work__meta">{tags.join(' · ')}</p>
       </div>
     </>
   )

@@ -12,7 +12,6 @@ import Process from '@/components/sections/process/Process'
 import Pricing from '@/components/sections/pricing/Pricing'
 import Team from '@/components/sections/team/Team'
 import Works from '@/components/sections/works/Works'
-// import Testimonials from '@/components/sections/testimonials/Testimonials'
 import CTA from '@/components/sections/cta/CTA'
 import Contact from '@/components/sections/contact/Contact'
 import LegalPage from '@/pages/Legal/LegalPage'
@@ -68,8 +67,6 @@ function HomeContent() {
         >
           <Works />
         </FadeIn>
-
-        {/* Testimonials section removed */}
 
         <FadeIn as="section" trigger="view" order={6} duration={1.5} distance={48}>
           <CTA />
